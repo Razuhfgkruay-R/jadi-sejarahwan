@@ -1,0 +1,2417 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Latihan Soal Sejarah Indonesia Kelas XII - PG</title>
+  <style>
+    :root {
+      --bg-base: #e0e5ec;
+      --bg-surface: #e0e5ec;
+      --text-primary: #2d3748;
+      --text-secondary: #5a677d;
+      --accent: #3b6ef6;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --heart: #e11d48;
+      --shadow-light: #ffffff;
+      --shadow-dark: #a3b1c6;
+      --neu-out: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+      --neu-out-sm: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+      --neu-in: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+      --neu-in-sm: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+      pointer-events: none;
+    }
+
+    @media print {
+      body {
+        display: none !important;
+      }
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 20px 16px 48px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 18px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    .brand-text p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Neumorphic Buttons */
+    .neu-btn {
+      border: none;
+      outline: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+    }
+
+    .neu-btn:hover {
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .neu-btn:active,
+    .neu-btn.active {
+      box-shadow: var(--neu-in-sm);
+      transform: translateY(0);
+      color: var(--accent);
+    }
+
+    .neu-btn.primary {
+      color: var(--accent);
+    }
+
+    .neu-btn.success {
+      color: var(--success);
+    }
+
+    .neu-btn.danger {
+      color: var(--danger);
+    }
+
+    .neu-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Mobile Quick Bar */
+    .mobile-toolbar {
+      display: none;
+    }
+
+    /* Layout Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Question Card */
+    .card {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .question-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    .badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topic-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 22px;
+      line-height: 1.7;
+    }
+
+    .statement-list {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      box-shadow: var(--neu-in-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .statement-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .statement-roman {
+      font-weight: 700;
+      color: var(--accent);
+      min-width: 30px;
+      flex-shrink: 0;
+    }
+
+    /* Options List */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 24px;
+    }
+
+    .option-item {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 2px solid transparent;
+      text-align: left;
+      width: 100%;
+    }
+
+    .option-item:hover:not(.locked) {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+
+    .option-item.selected {
+      box-shadow: var(--neu-in);
+      border-color: rgba(59, 110, 246, 0.45);
+      color: var(--accent);
+    }
+
+    .option-item.correct {
+      box-shadow: var(--neu-in);
+      border-color: rgba(22, 163, 74, 0.55);
+      color: var(--success);
+    }
+
+    .option-item.wrong {
+      box-shadow: var(--neu-in);
+      border-color: rgba(220, 38, 38, 0.55);
+      color: var(--danger);
+    }
+
+    .option-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .option-item.selected .option-letter,
+    .option-item.correct .option-letter,
+    .option-item.wrong .option-letter {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .option-label {
+      font-size: 0.95rem;
+      font-weight: 500;
+      flex: 1;
+      word-break: break-word;
+    }
+
+    .option-status-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Ready-to-Submit Banner inside Question Card */
+    .finish-prompt {
+      display: none;
+      margin-bottom: 20px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border: 1.5px solid rgba(22, 163, 74, 0.4);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .finish-prompt.visible {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .finish-prompt-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Explanation Box */
+    .explanation-box {
+      display: none;
+      margin-top: 8px;
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+    }
+
+    .explanation-box.visible {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .explanation-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .formula-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .explanation-steps {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Card Footer Nav */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stats-box {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+
+    .stats-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stats-title-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drawer-close-mobile {
+      display: none;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .stats-summary {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .nav-num {
+      height: 38px;
+      border: none;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .nav-num:hover {
+      color: var(--accent);
+    }
+
+    .nav-num.current {
+      box-shadow: var(--neu-in-sm);
+      color: var(--accent);
+      border: 1.5px solid rgba(59, 110, 246, 0.5);
+    }
+
+    .nav-num.answered {
+      color: var(--accent);
+      background: #dce4f2;
+    }
+
+    .nav-num.graded-correct {
+      color: var(--success);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .nav-num.graded-wrong {
+      color: var(--danger);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    /* Dedicated Result Screen (Lihat Nilai) */
+    .result-screen {
+      display: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .result-screen.visible {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .score-circle {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .score-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .grade-predicate {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .result-stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 18px 0 24px;
+    }
+
+    .stat-chip {
+      padding: 10px 18px;
+      border-radius: 14px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .result-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Welcome & Donation Popup Modal */
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(224, 229, 236, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .popup-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--bg-surface);
+      box-shadow: 12px 12px 24px var(--shadow-dark), -12px -12px 24px var(--shadow-light);
+      border-radius: 26px;
+      padding: 26px 22px;
+      text-align: center;
+      position: relative;
+      transform: scale(0.95);
+      transition: transform 0.25s ease;
+    }
+
+    .popup-overlay.open .popup-card {
+      transform: scale(1);
+    }
+
+    .popup-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      border: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .popup-close-btn:hover {
+      color: var(--danger);
+    }
+
+    .popup-close-btn:active {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .popup-badge-love {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      margin-top: 10px;
+    }
+
+    .popup-badge-love svg {
+      color: var(--heart);
+      flex-shrink: 0;
+    }
+
+    .popup-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .popup-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .qr-frame {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 18px;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .qr-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 10px;
+    }
+
+    .popup-action-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      color: var(--accent);
+      border-radius: 14px;
+    }
+
+    /* Security Guard Overlay (Anti-Inspect) */
+    .security-shield {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--bg-base);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .security-shield.active {
+      display: flex;
+    }
+
+    .security-box {
+      max-width: 380px;
+      padding: 28px 24px;
+      border-radius: 24px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+    }
+
+    sup {
+      font-size: 0.72em;
+      line-height: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =========================================================
+       MOBILE RESPONSIVE & THUMB-FRIENDLY ERGONOMICS (< 900px)
+       ========================================================= */
+    @media (max-width: 900px) {
+      body {
+        padding: 14px 12px 96px;
+      }
+
+      .header {
+        padding: 14px 16px;
+        border-radius: 18px;
+        margin-bottom: 14px;
+      }
+
+      .brand-icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.02rem;
+      }
+
+      .brand-text p {
+        font-size: 0.75rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .header-actions .neu-btn {
+        padding: 9px 8px;
+        font-size: 0.76rem;
+        gap: 5px;
+      }
+
+      .mobile-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-out-sm);
+        border-radius: 16px;
+        padding: 10px 14px;
+        margin-bottom: 14px;
+      }
+
+      .mobile-progress-info {
+        flex: 1;
+      }
+
+      .mobile-progress-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-bottom: 5px;
+      }
+
+      .mobile-progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-in-sm);
+        overflow: hidden;
+      }
+
+      .mobile-progress-bar-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+        border-radius: 999px;
+        transition: width 0.3s ease;
+      }
+
+      .main-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 18px;
+        box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+      }
+
+      .question-text {
+        font-size: 0.98rem;
+        line-height: 1.65;
+        margin-bottom: 18px;
+      }
+
+      .statement-list {
+        font-size: 0.88rem;
+        padding: 12px 13px;
+      }
+
+      .options-list {
+        gap: 11px;
+        margin-bottom: 16px;
+      }
+
+      .option-item {
+        padding: 12px 13px;
+        gap: 11px;
+        border-radius: 13px;
+      }
+
+      .option-item:hover:not(.locked) {
+        transform: none;
+      }
+
+      .option-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 0.82rem;
+        border-radius: 9px;
+      }
+
+      .option-label {
+        font-size: 0.9rem;
+      }
+
+      .card-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+        background: rgba(224, 229, 236, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+        border-top: 1px solid rgba(163, 177, 198, 0.45);
+        box-shadow: 0 -4px 16px rgba(163, 177, 198, 0.35);
+        display: grid;
+        grid-template-columns: 1fr 1.1fr 1.15fr;
+        gap: 8px;
+      }
+
+      .card-footer .neu-btn {
+        padding: 11px 8px;
+        font-size: 0.8rem;
+        border-radius: 12px;
+      }
+
+      .sidebar {
+        position: fixed;
+        inset: 0;
+        z-index: 9500;
+        background: rgba(224, 229, 236, 0.85);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        padding: 16px;
+        justify-content: flex-end;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.22s ease, visibility 0.22s ease;
+      }
+
+      .sidebar.mobile-open {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar .stats-box:first-child {
+        display: none;
+      }
+
+      .sidebar .stats-box:last-child {
+        max-height: 75vh;
+        overflow-y: auto;
+        border-radius: 24px;
+        padding: 20px 16px;
+      }
+
+      .drawer-close-mobile {
+        display: inline-flex;
+        padding: 6px 10px;
+        font-size: 0.78rem;
+      }
+
+      .nav-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 8px;
+      }
+
+      .nav-num {
+        height: 40px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+  <!-- Security Guard Overlay -->
+  <div class="security-shield" id="securityShield">
+    <div class="security-box">
+      <div class="brand-icon" style="margin: 0 auto 14px; color: var(--danger);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+      </div>
+      <h2 style="font-size: 1.1rem; margin-bottom: 6px;">Akses Inspeksi Dibatasi</h2>
+      <p style="font-size: 0.85rem; color: var(--text-secondary);">
+        Halaman ini dilindungi oleh sistem keamanan Razuhfgkruay. Tutup panel inspeksi untuk melanjutkan latihan.
+      </p>
+    </div>
+  </div>
+
+  <!-- Pop-up Sambutan & QR Donasi -->
+  <div class="popup-overlay" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+    <div class="popup-card">
+      <button type="button" class="popup-close-btn" id="btnClosePopup" aria-label="Tutup pop-up">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="popup-badge-love">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+        <span>Dibuat dengan cinta oleh Razuhfgkruay</span>
+      </div>
+
+      <h2 class="popup-title" id="popupHeading">Dukung Razuhfgkruay</h2>
+      <p class="popup-subtitle">Pindai kode QR di bawah ini jika ingin memberikan dukungan donasi.</p>
+
+      <div class="qr-frame">
+        <img
+          src="qr-donasi.jpeg"
+          alt="QR Code Donasi Razuhfgkruay"
+          draggable="false"
+          onerror="this.style.display='none'; document.getElementById('qrFallbackBox').style.display='flex';"
+        />
+        <div class="qr-fallback" id="qrFallbackBox">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v3h-3"></path>
+            <path d="M14 20h3"></path>
+            <path d="M20 20h.01"></path>
+          </svg>
+          <span>Letakkan file <strong>qr-donasi.jpeg</strong> di folder yang sama</span>
+        </div>
+      </div>
+
+      <button type="button" class="neu-btn popup-action-btn" id="btnStartQuiz">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+        <span>Mulai Latihan Soal</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container" id="appRoot">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <line x1="9" y1="7" x2="16" y2="7"></line>
+            <line x1="9" y1="11" x2="14" y2="11"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Latihan Sejarah Indonesia XII</h1>
+          <p>50 Soal Acak Pilihan Ganda &bull; Awal Kemerdekaan &ndash; Demokrasi Terpimpin</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="neu-btn" id="btnOpenDonate" title="Buka QR Donasi & Kredit">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v6h-6"></path>
+          </svg>
+          <span>QR Donasi</span>
+        </button>
+
+        <button type="button" class="neu-btn" id="btnToggleStudy" title="Tampilkan atau sembunyikan kunci & pembahasan">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span id="studyBtnLabel">Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn success" id="btnHeaderGrade">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="headerGradeLabel">Lihat Nilai</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Quick Toolbar -->
+    <div class="mobile-toolbar" id="mobileToolbar">
+      <div class="mobile-progress-info">
+        <div class="mobile-progress-top">
+          <span id="mobileAnsweredLabel">0 / 50 Terjawab</span>
+          <span id="mobilePercentLabel">0%</span>
+        </div>
+        <div class="mobile-progress-bar">
+          <div class="mobile-progress-bar-fill" id="mobileProgressFill"></div>
+        </div>
+      </div>
+      <button type="button" class="neu-btn primary" id="btnOpenNavDrawer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7"></rect>
+          <rect x="14" y="3" width="7" height="7"></rect>
+          <rect x="14" y="14" width="7" height="7"></rect>
+          <rect x="3" y="14" width="7" height="7"></rect>
+        </svg>
+        <span>Nomor</span>
+      </button>
+    </div>
+
+    <!-- Dedicated Result Screen (Lihat Nilai) -->
+    <section class="result-screen" id="resultScreen">
+      <div class="score-circle">
+        <span class="score-value" id="scoreValue">0</span>
+        <span class="score-sub">Nilai Akhir</span>
+      </div>
+      <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
+      <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan soal acak baru.
+      </p>
+
+      <div class="result-stats-row">
+        <div class="stat-chip" style="color: var(--success);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span id="correctCount">0 Benar</span>
+        </div>
+        <div class="stat-chip" style="color: var(--danger);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span id="wrongCount">0 Salah</span>
+        </div>
+        <div class="stat-chip" style="color: var(--warning);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span id="emptyCount">0 Kosong</span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="neu-btn primary" id="btnReviewAnswers">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span>Tinjau Jawaban &amp; Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn danger" id="btnResetFromResult">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+          <span>Ulangi &amp; Acak Soal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Quiz Content -->
+    <main class="main-grid" id="quizMainGrid">
+      <!-- Question Container -->
+      <section class="card">
+        <div class="question-meta">
+          <span class="badge" id="questionBadge">Soal 1 dari 50</span>
+          <span class="topic-tag" id="questionTopic">Awal Kemerdekaan</span>
+        </div>
+
+        <div class="question-text" id="questionText"></div>
+
+        <div class="options-list" id="optionsList"></div>
+
+        <!-- Banner otomatis muncul ketika semua soal terjawab / di soal terakhir -->
+        <div class="finish-prompt" id="finishPrompt">
+          <div class="finish-prompt-text" id="finishPromptText">
+            Semua soal telah dijawab. Siap melihat nilai akhir?
+          </div>
+          <button type="button" class="neu-btn success" id="btnPromptSeeScore">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Lihat Nilai Sekarang</span>
+          </button>
+        </div>
+
+        <div class="explanation-box" id="explanationBox">
+          <div class="explanation-header">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Konsep Kunci &amp; Pembahasan</span>
+          </div>
+          <div class="formula-pill" id="formulaText"></div>
+          <div class="explanation-steps" id="explanationSteps"></div>
+        </div>
+
+        <div class="card-footer">
+          <button type="button" class="neu-btn" id="btnPrev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <button type="button" class="neu-btn primary" id="btnCheckSingle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Kunci &amp; Bahas</span>
+          </button>
+
+          <button type="button" class="neu-btn" id="btnNext">
+            <span id="btnNextLabel">Selanjutnya</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sidebar Navigator (Drawer on Mobile) -->
+      <aside class="sidebar" id="sidebarDrawer">
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+              <span>Progres Pengerjaan</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="stats-summary">
+            <span id="answeredLabel">0 / 50 Terjawab</span>
+            <span id="percentLabel">0%</span>
+          </div>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              <span>Navigasi Nomor Soal</span>
+            </div>
+            <button type="button" class="neu-btn danger drawer-close-mobile" id="btnCloseNavDrawer">
+              <span>Tutup</span>
+            </button>
+          </div>
+          <div class="nav-grid" id="navGrid"></div>
+          <div style="margin-top: 16px; display: flex; gap: 10px;">
+            <button type="button" class="neu-btn success" id="btnDrawerSeeScore" style="flex: 1;">
+              <span>Lihat Nilai</span>
+            </button>
+            <button type="button" class="neu-btn danger" id="btnDrawerReset" style="flex: 1;">
+              <span>Acak Ulang</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         ANTI-COPY, ANTI-INSPECT & ANTI-DOWNLOAD PROTECTION
+         ========================================================= */
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+
+      ["copy", "cut", "paste", "dragstart", "selectstart"].forEach(function (evt) {
+        document.addEventListener(evt, function (e) {
+          e.preventDefault();
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        const key = (e.key || "").toUpperCase();
+        const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+        // Blokir F12, Ctrl+Shift+I/J/C, Ctrl+U, Ctrl+S, Ctrl+P, Ctrl+C, Ctrl+A
+        if (
+          e.key === "F12" ||
+          (ctrlOrMeta && e.shiftKey && (key === "I" || key === "J" || key === "C" || key === "K")) ||
+          (ctrlOrMeta && (key === "U" || key === "S" || key === "P" || key === "C" || key === "A" || key === "X"))
+        ) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+
+      // Deteksi DevTools pada desktop tanpa mengganggu viewport browser HP
+      const shieldEl = document.getElementById("securityShield");
+      function detectDevTools() {
+        const isDesktop = window.innerWidth > 900 && !("ontouchstart" in window);
+        if (!isDesktop) return;
+        const widthDiff = window.outerWidth - window.innerWidth > 170;
+        const heightDiff = window.outerHeight - window.innerHeight > 170;
+        if (widthDiff || heightDiff) {
+          shieldEl.classList.add("active");
+        } else {
+          shieldEl.classList.remove("active");
+        }
+      }
+      window.addEventListener("resize", detectDevTools);
+      setInterval(detectDevTools, 1200);
+
+      /* =========================================================
+         BANK SOAL (k = kunci terenkripsi sederhana: (idx + 7) * 3)
+         ========================================================= */
+      const encodeKey = (idx) => (idx + 7) * 3;
+      const decodeKey = (code) => Math.round(code / 3) - 7;
+
+      const rawQuestions = [
+        {
+          topic: "Awal Kemerdekaan",
+          q: "Salah satu poin penting yang dideklarasikan dalam Piagam Atlantik (1941) oleh Franklin D. Roosevelt dan Winston Churchill yang menjadi inspirasi bagi bangsa-bangsa terjajah di Asia-Afrika adalah ....",
+          options: [
+            "penghapusan seluruh sistem monarki di kawasan Eropa dan Asia",
+            "pembentukan pasukan perdamaian dunia di bawah kendali Amerika Serikat",
+            "pengakuan hak setiap bangsa untuk menentukan nasibnya sendiri (<i>self-determination</i>)",
+            "pembagian wilayah jajahan eks Blok Poros kepada negara-negara pemenang perang",
+            "pemberian bantuan dana rekonstruksi ekonomi tanpa syarat bagi negara berkembang"
+],
+          k: encodeKey(2),
+          formula: "Piagam Atlantik (14 Agustus 1941) — Hak Menentukan Nasib Sendiri",
+          steps: "Piagam Atlantik memuat 8 poin kesepakatan antara AS dan Inggris. Poin terpenting yang memicu semangat kemerdekaan negara-negara Asia-Afrika adalah pengakuan hak setiap bangsa untuk menentukan nasibnya sendiri (<i>right of self-determination</i>)."
+        },
+        {
+          topic: "Pembentukan Pemerintahan",
+          q: "Pada sidang PPKI tanggal 18 Agustus 1945 disepakati pembentukan Komite Nasional Indonesia Pusat (KNIP) untuk membantu tugas Presiden. Selain di tingkat pusat, komite nasional juga dibentuk di tingkat ....",
+          options: [
+            "kecamatan dan kelurahan",
+            "provinsi atau daerah",
+            "badan usaha milik negara",
+            "perwakilan diplomatik luar negeri",
+            "markas besar tentara keamanan"
+],
+          k: encodeKey(1),
+          formula: "Sidang PPKI 18 Agustus 1945 — KNIP & KNID",
+          steps: "Sesuai keputusan sidang PPKI tanggal 18 Agustus 1945, selain Komite Nasional Indonesia Pusat (KNIP) di ibu kota, dibentuk pula Komite Nasional Indonesia Daerah (KNID) di setiap provinsi/daerah untuk membantu tugas kepala daerah sebelum terbentuknya DPRD."
+        },
+        {
+          topic: "Awal Kemerdekaan",
+          q: "Perubahan sistem pemerintahan Indonesia dari presidensial menjadi parlementer pada November 1945 ditandai dengan terbentuknya kabinet pertama yang dipimpin oleh perdana menteri ....",
+          options: [
+            "Amir Sjarifuddin",
+            "Mohammad Hatta",
+            "Sutan Syahrir",
+            "Mohammad Natsir",
+            "Ali Sastroamidjojo"
+],
+          k: encodeKey(2),
+          formula: "Maklumat Pemerintah 14 November 1945 — Kabinet Syahrir I",
+          steps: "Setelah keluarnya Maklumat Pemerintah tanggal 14 November 1945, sistem pemerintahan berubah dari presidensial menjadi parlementer. Sutan Syahrir ditunjuk sebagai Perdana Menteri pertama yang memimpin Kabinet Syahrir I."
+        },
+        {
+          topic: "Kekosongan Kekuasaan",
+          q: "Setelah Jepang menyerah tanpa syarat kepada Sekutu pada 15 Agustus 1945, tentara Jepang di Indonesia menarik diri dari sejumlah daerah perkotaan dengan tujuan ....",
+          options: [
+            "menyerahkan seluruh persenjataan secara sukarela kepada para pemuda Indonesia",
+            "menghindari bentrokan fisik dengan rakyat sambil menjaga <i>status quo</i> hingga Sekutu tiba",
+            "mempersiapkan serangan balasan gerilya terhadap pasukan Sekutu dari wilayah pedalaman",
+            "memulangkan seluruh warga sipil Jepang melalui pelabuhan-pelabuhan kecil di pedesaan",
+            "membantu pemerintah RI menata kembali sistem administrasi pemerintahan di daerah"
+],
+          k: encodeKey(1),
+          formula: "Kewajiban Status Quo Jepang Pasca-Menyerah (15 Agustus 1945)",
+          steps: "Berdasarkan perjanjian penyerahan kalah kepada Sekutu, Jepang wajib menjaga <i>status quo</i> (keadaan seperti semula) di Indonesia sampai pasukan Sekutu datang. Menarik diri dari perkotaan adalah taktik Jepang menghindari bentrokan terbuka dengan rakyat Indonesia yang sedang melucuti senjata mereka."
+        },
+        {
+          topic: "Ekonomi Awal Kemerdekaan",
+          q: "Kondisi perekonomian Indonesia pada awal kemerdekaan mengalami inflasi yang sangat parah. Penyebab utama kacaunya tatanan keuangan pada masa tersebut adalah ....",
+          options: [
+            "tingginya utang luar negeri yang diwariskan oleh pemerintah pendudukan Jepang",
+            "beredarnya tiga jenis mata uang secara tidak terkendali di tengah masyarakat",
+            "penutupan seluruh bank milik pemerintah oleh pasukan Sekutu di Jakarta",
+            "gagal panen raya di seluruh pulau Jawa akibat kemarau panjang",
+            "penghapusan pajak ekspor-impor oleh Kementerian Keuangan RI"
+],
+          k: encodeKey(1),
+          formula: "Hiperinflasi Awal Kemerdekaan — Peredaran Tiga Mata Uang",
+          steps: "Pemerintah belum memiliki mata uang sendiri sehingga tiga mata uang lama—uang De Javasche Bank, uang pemerintah Hindia Belanda, dan uang pendudukan Jepang (yang jumlahnya sangat banyak karena terus dicetak)—beredar bersamaan tanpa kendali, memicu hiperinflasi."
+        },
+        {
+          topic: "Blokade Ekonomi NICA",
+          q: "Sejak November 1945, Belanda (NICA) melakukan blokade ekonomi terhadap wilayah Republik Indonesia dengan tujuan utama ....",
+          options: [
+            "mencegah masuknya senjata selundupan dari negara-negara Blok Timur",
+            "memaksa pemerintah RI menandatangani perjanjian dagang jangka panjang",
+            "meruntuhkan perekonomian RI agar rakyat gelisah dan tidak percaya kepada pemerintah",
+            "melindungi kapal-kapal dagang Sekutu dari serangan bajak laut di Selat Malaka",
+            "mengalihkan seluruh jalur ekspor rempah-rempah Indonesia menuju pelabuhan Singapura"
+],
+          k: encodeKey(2),
+          formula: "Blokade Laut Belanda (NICA) sejak November 1945",
+          steps: "Belanda (NICA) menutup pintu keluar-masuk perdagangan RI agar kas negara kosong, barang kebutuhan pokok langka, dan rakyat mengalami kesulitan ekonomi. Tujuannya agar rakyat kecewa lalu berbalik membenci pemerintah RI yang baru berdiri."
+        },
+        {
+          topic: "Ekonomi Awal Kemerdekaan",
+          q: "Di tengah kekosongan kas negara pada awal kemerdekaan, sektor yang menjadi sumber utama pendapatan pemerintah Republik Indonesia berasal dari ....",
+          options: [
+            "pertambangan minyak bumi dan batu bara",
+            "pertanian dan perkebunan",
+            "industri manufaktur dan tekstil",
+            "jasa transportasi laut dan perbankan",
+            "pajak penghasilan pegawai negeri"
+],
+          k: encodeKey(1),
+          formula: "Struktur Ekonomi RI Awal Kemerdekaan — Sektor Agraris",
+          steps: "Pada awal kemerdekaan, industri dan pertambangan masih dikuasai Jepang/Sekutu atau rusak akibat perang, sementara pajak belum berjalan. Satu-satunya sektor yang langsung menghasilkan komoditas ekspor dan pemasukan negara adalah pertanian dan perkebunan."
+        },
+        {
+          topic: "Ekonomi Awal Kemerdekaan",
+          q: "Mata uang yang dikeluarkan oleh pemerintah Indonesia sebagai pengganti mata uang Jepang pada masa awal kemerdekaan Indonesia adalah ....",
+          options: [
+            "ringgit",
+            "mata uang NICA",
+            "Oeang Repoeblik Indonesia",
+            "uang De Javasche Bank",
+            "uang Hindia Belanda"
+],
+          k: encodeKey(2),
+          formula: "Penerbitan Oeang Repoeblik Indonesia (ORI) — 30 Oktober 1946",
+          steps: "Untuk menggantikan uang Jepang dan menstabilkan nilai tukar, pemerintah RI resmi mengedarkan Oeang Repoeblik Indonesia (ORI) mulai tanggal 30 Oktober 1946."
+        },
+        {
+          topic: "Diplomasi Beras",
+          q: "Pemerintah Indonesia mengirimkan bantuan 500.000 ton beras kepada rakyat India yang sedang dilanda kelaparan pada tahun 1946. Sebagai balasannya, pemerintah India mengirimkan bantuan berupa ....",
+          options: [
+            "senjata api dan amunisi ringan",
+            "kapal perang dan pesawat latih",
+            "bahan pakaian dan obat-obatan",
+            "mesin percetakan uang dan kertas",
+            "tenaga ahli pertanian dan irigasi"
+],
+          k: encodeKey(2),
+          formula: "Diplomasi Beras Indonesia–India (1946)",
+          steps: "Sebagai balasan atas bantuan 500.000 ton beras dari Indonesia untuk mengatasi kelaparan di India, pemerintah India mengirimkan bantuan barang yang sangat dibutuhkan rakyat Indonesia akibat blokade Belanda, yaitu bahan pakaian dan obat-obatan."
+        },
+        {
+          topic: "Kebijakan Ekonomi Awal",
+          q: "Rencana produksi tiga tahun (1948–1950) yang bertujuan mencapai swasembada pangan dengan cara memperbanyak kebun bibit dan mencegah penyembelihan hewan pertanian disusun oleh Menteri Urusan Bahan Makanan bernama ....",
+          options: [
+            "Ir. Surachman",
+            "I.J. Kasimo",
+            "Ir. Darmawan Mangunkusumo",
+            "Sjafruddin Prawiranegara",
+            "Dr. A.K. Gani"
+],
+          k: encodeKey(1),
+          formula: "Kasimo Plan (Rencana Produksi Tiga Tahun 1948–1950)",
+          steps: "Program swasembada pangan tiga tahun (1948–1950) yang dikenal sebagai Kasimo Plan disusun oleh Menteri Urusan Bahan Makanan, I.J. Kasimo (Ignatius Joseph Kasimo)."
+        },
+        {
+          topic: "Kebijakan Ekonomi Awal",
+          q: "Untuk menghimpun dana dari masyarakat guna membiayai perjuangan dan mengisi kas negara yang kosong pada awal tahun 1946, Program Pinjaman Nasional dipimpin oleh Menteri Keuangan ....",
+          options: [
+            "Ir. Surachman",
+            "Sumitro Djojohadikusumo",
+            "Jusuf Wibisono",
+            "Mr. A.A. Maramis",
+            "Sjafruddin Prawiranegara"
+],
+          k: encodeKey(0),
+          formula: "Program Pinjaman Nasional (1946) — Kementerian Keuangan",
+          steps: "Program Pinjaman Nasional (1946) yang menghimpun dana pinjaman dari rakyat melalui Bank Tabungan Pos dan pegadaian dipimpin oleh Menteri Keuangan saat itu, Ir. Surachman."
+        },
+        {
+          topic: "Kebijakan Ekonomi Awal",
+          q: "Konferensi Ekonomi yang diselenggarakan pada Februari 1946 untuk membahas masalah produksi, distribusi makanan, serta status perkebunan dipimpin oleh Menteri Kemakmuran ....",
+          options: [
+            "I.J. Kasimo",
+            "Ir. Darmawan Mangunkusumo",
+            "Ir. Surachman",
+            "Mr. Assaat",
+            "Wilopo"
+],
+          k: encodeKey(1),
+          formula: "Konferensi Ekonomi Februari 1946 di Solo",
+          steps: "Konferensi Ekonomi Februari 1946 di Solo untuk membahas masalah produksi, distribusi pangan, dan status perkebunan diprakarsai dan dipimpin oleh Menteri Kemakmuran, Ir. Darmawan Mangunkusumo."
+        },
+        {
+          topic: "Agresi Militer II & PDRI",
+          q: "Ketika Yogyakarta jatuh ke tangan Belanda pada Agresi Militer II dan Presiden Soekarno beserta Wakil Presiden Mohammad Hatta ditawan, pemerintahan Republik Indonesia tetap berjalan melalui PDRI di Bukittinggi yang dipimpin oleh ....",
+          options: [
+            "Mr. Assaat",
+            "Sjafruddin Prawiranegara",
+            "Jenderal Soedirman",
+            "Sri Sultan Hamengkubuwono IX",
+            "Dr. Sudarsono"
+],
+          k: encodeKey(1),
+          formula: "Pemerintahan Darurat Republik Indonesia (PDRI) — 19 Desember 1948",
+          steps: "Sesaat sebelum ditangkap Belanda pada Agresi Militer II (19 Desember 1948), Presiden Soekarno mengirim radiogram mandat kepada Menteri Kemakmuran Sjafruddin Prawiranegara yang sedang berada di Bukittinggi (Sumatra Barat) untuk membentuk Pemerintahan Darurat Republik Indonesia (PDRI)."
+        },
+        {
+          topic: "Pembentukan TNI",
+          q: "Berdasarkan hasil pembahasan panitia kecil dalam sidang PPKI tanggal 22 Agustus 1945, pemerintah membentuk badan pertahanan resmi bernama ....",
+          options: [
+            "Tentara Keamanan Rakyat (TKR)",
+            "Tentara Nasional Indonesia (TNI)",
+            "Badan Keamanan Rakyat (BKR)",
+            "Barisan Pelopor Indonesia (BPI)",
+            "Tentara Republik Indonesia (TRI)"
+],
+          k: encodeKey(2),
+          formula: "Sidang PPKI III (22 Agustus 1945) — Pembentukan BKR",
+          steps: "Pada sidang PPKI ketiga tanggal 22 Agustus 1945, pemerintah membentuk Badan Keamanan Rakyat (BKR) sebagai bagian dari Badan Penolong Keluarga Korban Perang (BPKKP) agar tidak memancing kecurigaan Sekutu dan Jepang."
+        },
+        {
+          topic: "Pembentukan TNI",
+          q: "Presiden Soekarno mengangkat seorang tokoh mantan perwira PETA untuk menjabat sebagai pimpinan/komandan BKR Pusat, yaitu ....",
+          options: [
+            "Oerip Soemohardjo",
+            "Supriyadi",
+            "Kaprawi",
+            "Jenderal Soedirman",
+            "Gatot Soebroto"
+],
+          k: encodeKey(2),
+          formula: "Pimpinan Badan Keamanan Rakyat (BKR) Pusat",
+          steps: "Presiden Soekarno menunjuk Kaprawi (mantan perwira PETA) sebagai ketua/komandan BKR Pusat, didampingi Sutalaksana sebagai wakil ketua."
+        },
+        {
+          topic: "Pembentukan TNI",
+          q: "Pada saat pembentukan Tentara Keamanan Rakyat (TKR) tanggal 5 Oktober 1945, tokoh mantan perwira KNIL yang ditunjuk untuk menyusun organisasi tentara dan diangkat sebagai Kepala Staf Umum TKR adalah ....",
+          options: [
+            "Supriyadi",
+            "Oerip Soemohardjo",
+            "A.H. Nasution",
+            "T.B. Simatupang",
+            "Bambang Sugeng"
+],
+          k: encodeKey(1),
+          formula: "Pembentukan TKR (5 Oktober 1945) — Kepala Staf Umum",
+          steps: "Ketika BKR diubah menjadi Tentara Keamanan Rakyat (TKR) pada 5 Oktober 1945, Supriyadi diangkat sebagai Panglima Tertinggi (namun tidak pernah muncul karena hilang pasca pemberontakan PETA Blitar), sedangkan tugas menyusun organisasi tentara dijalankan oleh Kepala Staf Umum TKR, Oerip Soemohardjo."
+        },
+        {
+          topic: "Kedatangan Sekutu & NICA",
+          q: "Selain upaya pengambilalihan kekuasaan dari tangan Jepang, ancaman utama terhadap kedaulatan Indonesia pada awal kemerdekaan adalah ....",
+          options: [
+            "serangan militer dari pasukan Tiongkok di wilayah Kalimantan Barat",
+            "kedatangan pasukan Sekutu yang diboncengi oleh tentara Belanda (NICA)",
+            "pemberontakan separatis bersenjata di seluruh wilayah Indonesia Timur",
+            "invasi pasukan Inggris yang ingin menjadikan Jawa sebagai koloni mahkota",
+            "blokade udara yang dilakukan oleh angkatan udara Australia"
+],
+          k: encodeKey(1),
+          formula: "Kedatangan AFNEI yang Diboncengi NICA",
+          steps: "Selain melucuti tentara Jepang, ancaman terbesar bagi kedaulatan RI adalah kedatangan pasukan Sekutu (AFNEI) yang ternyata diboncengi oleh NICA (<i>Netherlands Indies Civil Administration</i>) yang berniat menegakkan kembali kekuasaan kolonial Belanda."
+        },
+        {
+          topic: "Kedatangan Sekutu & NICA",
+          q: "Kedatangan pasukan Sekutu (AFNEI) di Indonesia memicu kekhawatiran besar di kalangan kelompok nasionalis karena ....",
+          options: [
+            "Sekutu berencana menghapuskan seluruh bahasa daerah di Indonesia",
+            "rencana Sekutu melucuti tentara Jepang dinilai sebagai jalan masuk bagi Belanda untuk menjajah kembali",
+            "Sekutu membawa ribuan pekerja paksa dari India untuk menggantikan buruh lokal",
+            "pasukan Sekutu menuntut agar ibu kota Indonesia dipindahkan ke Surabaya",
+            "Sekutu melarang pengibaran bendera Merah Putih di seluruh kedutaan asing"
+],
+          k: encodeKey(1),
+          formula: "Kekhawatiran Nasionalis terhadap Misi Sekutu & NICA",
+          steps: "Kelompok nasionalis curiga bahwa misi Sekutu melucuti tentara Jepang dan membebaskan tawanan perang Eropa (APWI) dimanfaatkan oleh Belanda (NICA) untuk mempersenjatai kembali bekas tentara KNIL guna menjajah Indonesia."
+        },
+        {
+          topic: "Perebutan Kekuasaan",
+          q: "Peristiwa pengambilalihan kekuasaan dan pelucutan senjata tentara Jepang oleh para pemuda dan rakyat di Kota Malang terjadi pada tanggal ....",
+          options: [
+            "19 Agustus 1945",
+            "2 September 1945",
+            "21 September 1945",
+            "10 Oktober 1945",
+            "28 Oktober 1945"
+],
+          k: encodeKey(2),
+          formula: "Perebutan Kekuasaan dari Jepang di Malang — 21 September 1945",
+          steps: "Perebutan kekuasaan dan pelucutan senjata tentara Jepang di Kota Malang (termasuk markas Kempeitai dan pangkalan udara Bugis) terjadi pada tanggal 21 September 1945."
+        },
+        {
+          topic: "Kedatangan Sekutu",
+          q: "Operasi militer Sekutu di wilayah Asia Tenggara setelah Perang Dunia II berada di bawah komando SEAC (<i>South East Asia Command</i>) yang dipimpin oleh Panglima Tertinggi bernama ....",
+          options: [
+            "Letnan Jenderal Sir Philip Christison",
+            "Laksamana Lord Louis Mountbatten",
+            "Brigadir Jenderal A.W.S. Mallaby",
+            "Mayor Jenderal E.C. Mansergh",
+            "Jenderal Douglas MacArthur"
+],
+          k: encodeKey(1),
+          formula: "Panglima Tertinggi SEAC (South East Asia Command)",
+          steps: "Komando Asia Tenggara Sekutu atau SEAC (<i>South East Asia Command</i>) dipimpin oleh Panglima Tertinggi Laksamana Lord Louis Mountbatten (sedangkan Letjen Sir Philip Christison adalah panglima AFNEI yang bertugas khusus di Indonesia)."
+        },
+        {
+          topic: "Pertempuran Surabaya",
+          q: "Setelah tewasnya Brigadir Jenderal A.W.S. Mallaby, Mayor Jenderal E.C. Mansergh mengeluarkan ultimatum yang memerintahkan seluruh rakyat Surabaya menyerahkan senjata dengan batas waktu paling lambat pada ....",
+          options: [
+            "9 November 1945 pukul 18.00 WIB",
+            "10 November 1945 pukul 06.00 WIB",
+            "10 November 1945 pukul 12.00 WIB",
+            "11 November 1945 pukul 06.00 WIB",
+            "15 November 1945 pukul 00.00 WIB"
+],
+          k: encodeKey(1),
+          formula: "Ultimatum Mayjen E.C. Mansergh — 10 November 1945 Pukul 06.00 WIB",
+          steps: "Ultimatum Mayor Jenderal E.C. Mansergh dikeluarkan pada 9 November 1945 dan memberi batas waktu penyerahan senjata seluruh rakyat Surabaya paling lambat pukul 06.00 pagi tanggal 10 November 1945."
+        },
+        {
+          topic: "Pertempuran Ambarawa",
+          q: "Latar belakang utama yang memicu kemarahan rakyat hingga meletusnya Pertempuran Ambarawa pada November 1945 adalah ....",
+          options: [
+            "pasukan Sekutu membakar gedung-gedung pemerintahan di pusat Kota Semarang",
+            "Sekutu dan NICA melanggar kesepakatan dengan membebaskan serta mempersenjatai tawanan perang Belanda",
+            "tentara Sekutu melarang petani di wilayah Ambarawa memanen hasil pertanian mereka",
+            "pasukan Inggris menawan Gubernur Jawa Tengah Wongsonegoro tanpa alasan jelas",
+            "Belanda memaksakan berlakunya mata uang NICA secara paksa di pasar-pasar Ambarawa"
+],
+          k: encodeKey(1),
+          formula: "Latar Belakang Pertempuran Ambarawa (November–Desember 1945)",
+          steps: "Pasukan Sekutu yang awalnya diizinkan masuk ke Magelang dan Ambarawa untuk mengurus tawanan perang ternyata melanggar kesepakatan dengan membebaskan serta mempersenjatai tawanan Belanda (eks-KNIL), sehingga memicu kemarahan TKR dan rakyat."
+        },
+        {
+          topic: "Pertempuran Ambarawa",
+          q: "Dalam Pertempuran Ambarawa, gugurnya Letnan Kolonel Isdiman membuat komando pasukan TKR segera diambil alih secara langsung oleh ....",
+          options: [
+            "Kolonel Gatot Soebroto",
+            "Kolonel Soedirman",
+            "Letnan Kolonel Soeharto",
+            "Mayor Jenderal Moestopo",
+            "Kolonel A.H. Nasution"
+],
+          k: encodeKey(1),
+          formula: "Tokoh Pimpinan Pertempuran Ambarawa — Kolonel Soedirman",
+          steps: "Setelah Komandan Resimen Banyumas Letkol Isdiman gugur dalam pertempuran, pimpinan pasukan TKR langsung diambil alih oleh Kolonel Soedirman (Panglima Divisi V Banyumas) yang kemudian memenangkan pertempuran dengan taktik gelar Supit Urang."
+        },
+        {
+          topic: "Puputan Margarana",
+          q: "Perlawanan habis-habisan rakyat Bali melawan pasukan Belanda dalam peristiwa Puputan Margarana pada 20 November 1946 dipimpin oleh ....",
+          options: [
+            "Ida Anak Agung Gde Agung",
+            "I Gusti Ketut Jelantik",
+            "I Gusti Ngurah Rai",
+            "Untung Surapati",
+            "I Made Pica"
+],
+          k: encodeKey(2),
+          formula: "Puputan Margarana Bali (20 November 1946) — I Gusti Ngurah Rai",
+          steps: "Perang habis-habisan (puputan) di Desa Marga, Tabanan, Bali (Puputan Margarana) pada 20 November 1946 dipimpin oleh Komandan Resimen Ngurah Rai, Letkol I Gusti Ngurah Rai."
+        },
+        {
+          topic: "Perjuangan Diplomasi",
+          q: "Perundingan Linggarjati melibatkan Delegasi Indonesia yang dipimpin oleh Sutan Syahrir dan Delegasi Belanda yang dipimpin oleh Prof. Schermerhorn. Peran penting Perjanjian Linggarjati dalam pengakuan kemerdekaan Indonesia adalah ....",
+          options: [
+            "adanya rencana pembentukan Republik Indonesia Serikat (RIS)",
+            "kewajiban Belanda untuk meninggalkan wilayah Indonesia paling lambat 1 Januari 1949",
+            "adanya pemisahan garis demarkasi yang dikenal dengan nama Garis Van Mook",
+            "pengakuan kedaulatan Republik Indonesia oleh Belanda secara <i>de facto</i>, meliputi Sumatra, Jawa, dan Madura",
+            "Republik Indonesia merupakan bagian dari RIS"
+],
+          k: encodeKey(3),
+          formula: "Isi Perundingan Linggarjati — Pengakuan De Facto Wilayah RI",
+          steps: "Pasal 1 Perundingan Linggarjati menyatakan bahwa Belanda mengakui secara <i>de facto</i> wilayah Republik Indonesia yang meliputi Sumatra, Jawa, dan Madura."
+        },
+        {
+          topic: "Agresi Militer Belanda I",
+          q: "Serangan militer Belanda pertama terhadap wilayah Republik Indonesia yang dikenal dengan sandi <i>Operatie Product</i> pada 21 Juli 1947 dipimpin oleh ....",
+          options: [
+            "Jenderal Simon Hendrik Spoor",
+            "Letnan Gubernur Jenderal Hubertus Johannes van Mook",
+            "Kapten Raymond Westerling",
+            "Perdana Menteri Willem Drees",
+            "Dr. J.H. van Roijen"
+],
+          k: encodeKey(1),
+          formula: "Agresi Militer Belanda I (Operatie Product — 21 Juli 1947)",
+          steps: "Agresi Militer Belanda I (<i>Operatie Product</i>) pada 21 Juli 1947 diperintahkan dan dipimpin oleh Letnan Gubernur Jenderal Belanda, Hubertus Johannes van Mook (dibantu Jenderal Spoor sebagai panglima lapangan)."
+        },
+        {
+          topic: "Komisi Tiga Negara",
+          q: "Dewan Keamanan PBB mendirikan Komisi Jasa Baik yang terdiri dari beberapa wakil negara dalam perjanjian Renville, yaitu ....",
+          options: [
+            "Australia, Inggris, dan Mesir",
+            "Australia, Belgia, dan Amerika Serikat",
+            "Belgia, Inggris, dan Australia",
+            "Amerika Serikat, Prancis, dan Mesir",
+            "Amerika Serikat, Inggris, dan Belgia"
+],
+          k: encodeKey(1),
+          formula: "Anggota Komisi Tiga Negara (KTN / Committee of Good Offices)",
+          steps: "Komisi Tiga Negara (KTN) terdiri dari tiga anggota: Australia (dipilih Indonesia), Belgia (dipilih Belanda), dan Amerika Serikat (pihak netral yang dipilih oleh Australia dan Belgia)."
+        },
+        {
+          topic: "Perjanjian Renville",
+          q: "Dampak ditandatanganinya Perjanjian Renville pada Januari 1948 membuat wilayah kedaulatan Republik Indonesia semakin menyempit karena Belanda hanya mengakui wilayah RI atas ....",
+          options: [
+            "Jawa, Madura, dan Sumatra",
+            "seluruh Pulau Jawa dan Sumatra",
+            "Jawa Tengah, Yogyakarta, dan sebagian Sumatra",
+            "Yogyakarta dan Surakarta saja",
+            "Sumatra bagian selatan dan Jawa Timur"
+],
+          k: encodeKey(2),
+          formula: "Wilayah RI dalam Perjanjian Renville (Garis Van Mook)",
+          steps: "Perjanjian Renville memaksa Indonesia mengakui Garis Van Mook, sehingga wilayah RI menyempit dan Belanda hanya mengakui wilayah RI atas Jawa Tengah, Yogyakarta, dan sebagian Sumatra."
+        },
+        {
+          topic: "Agresi Militer II & PDRI",
+          q: "Menghadapi kemungkinan jatuhnya ibu kota Yogyakarta akibat Agresi Militer Belanda II pada 19 Desember 1948, Presiden Soekarno memberikan mandat melalui radiogram kepada Sjafruddin Prawiranegara untuk membentuk ....",
+          options: [
+            "Kabinet Presidensial Darurat",
+            "Pemerintahan Darurat Republik Indonesia (PDRI)",
+            "Dewan Pertahanan Nasional Sementara",
+            "Komite Nasional Indonesia Daerah Sumatra",
+            "Pemerintah Revolusioner Republik Indonesia (PRRI)"
+],
+          k: encodeKey(1),
+          formula: "Mandat Radiogram Presiden Soekarno — Pembentukan PDRI",
+          steps: "Mandat radiogram Soekarno kepada Sjafruddin Prawiranegara bertujuan membentuk Pemerintahan Darurat Republik Indonesia (PDRI) di Bukittinggi agar mata dunia melihat bahwa pemerintahan RI masih sah dan berdaulat meski ibu kota Yogyakarta diduduki Belanda."
+        },
+        {
+          topic: "Perjanjian Renville",
+          q: "Salah satu konsekuensi militer dari Perjanjian Renville adalah keharusan pasukan TNI meninggalkan daerah-daerah kantong gerilya (<i>pockets</i>) di wilayah yang dikuasai Belanda, yang memicu peristiwa ....",
+          options: [
+            "Serangan Umum 1 Maret 1949",
+            "<i>Long March</i> Divisi Siliwangi dari Jawa Barat menuju Yogyakarta",
+            "Pertempuran Medan Area di Sumatra Utara",
+            "Peristiwa Bandung Lautan Api",
+            "Pemberontakan PETA di Blitar"
+],
+          k: encodeKey(1),
+          formula: "Dampak Militer Perjanjian Renville — Hijrah Divisi Siliwangi",
+          steps: "Akibat pengakuan Garis Van Mook dalam Perjanjian Renville, sekitar 35.000 pasukan TNI dari daerah kantong gerilya (<i>pockets</i>) di Jawa Barat harus hijrah berjalan kaki menuju wilayah RI di Yogyakarta, yang dikenal sebagai peristiwa <i>Long March</i> Divisi Siliwangi."
+        },
+        {
+          topic: "Demokrasi Liberal",
+          q: "Urutan kronologis kabinet yang memerintah pada masa Demokrasi Liberal sejak tahun 1950 hingga keluarnya Dekrit Presiden 1959 yang tepat adalah ....",
+          options: [
+            "Natsir – Sukiman – Wilopo – Ali Sastroamidjojo I – Burhanuddin Harahap – Ali Sastroamidjojo II – Djuanda",
+            "Natsir – Wilopo – Sukiman – Burhanuddin Harahap – Ali Sastroamidjojo I – Djuanda – Ali Sastroamidjojo II",
+            "Sukiman – Natsir – Ali Sastroamidjojo I – Wilopo – Burhanuddin Harahap – Djuanda – Ali Sastroamidjojo II",
+            "Natsir – Sukiman – Ali Sastroamidjojo I – Wilopo – Ali Sastroamidjojo II – Burhanuddin Harahap – Djuanda",
+            "Wilopo – Natsir – Sukiman – Burhanuddin Harahap – Ali Sastroamidjojo I – Ali Sastroamidjojo II – Djuanda"
+],
+          k: encodeKey(0),
+          formula: "Urutan Kabinet Demokrasi Liberal (1950–1959): Na-Su-Wi-A-Bu-A-Dju",
+          steps: "Urutan 7 kabinet masa Demokrasi Liberal (1950–1959) dapat diingat dengan singkatan Na-Su-Wi-A-Bu-A-Dju: Natsir – Sukiman – Wilopo – Ali Sastroamidjojo I – Burhanuddin Harahap – Ali Sastroamidjojo II – Djuanda."
+        },
+        {
+          topic: "Demokrasi Liberal",
+          q: "Kabinet Djuanda yang dibentuk pada tahun 1957 dikenal sebagai <i>zaken kabinet</i> karena para menterinya dipilih berdasarkan ....",
+          options: [
+            "perimbangan jumlah kursi partai pemenang Pemilu 1955",
+            "keahlian dan profesionalisme di bidangnya, bukan keterwakilan partai politik",
+            "penunjukan langsung oleh pimpinan angkatan bersenjata",
+            "kesepakatan antara golongan nasionalis dan komunis",
+            "rekomendasi dari Dewan Konstituante di Bandung"
+],
+          k: encodeKey(1),
+          formula: "Konsep Zaken Kabinet (Kabinet Karya / Djuanda 1957)",
+          steps: "<i>Zaken kabinet</i> adalah kabinet yang jajaran menterinya diisi oleh para ahli/teknokrat yang kompeten di bidangnya masing-masing, bukan atas dasar jatah kursi partai politik."
+        },
+        {
+          topic: "Organisasi Perempuan 1950-an",
+          q: "Pada dekade 1950-an, gerakan perempuan turut aktif dalam kehidupan sosial dan pendidikan. Organisasi perempuan yang lahir dan berkembang dari kalangan Muhammadiyah adalah ....",
+          options: [
+            "Muslimat NU",
+            "Wanita Katolik Republik Indonesia",
+            "'Aisyiyah",
+            "Gerwani",
+            "Perwari"
+],
+          k: encodeKey(2),
+          formula: "Organisasi Perempuan Muhammadiyah — 'Aisyiyah",
+          steps: "Organisasi perempuan otonom yang lahir dan bernaung di bawah persyarikatan Muhammadiyah adalah 'Aisyiyah (didirikan K.H. Ahmad Dahlan dan Nyai Walidah), sedangkan Muslimat NU milik NU dan Gerwani berafiliasi ke PKI."
+        },
+        {
+          topic: "Pemilu 1955",
+          q: "Pelaksanaan Pemilihan Umum pertama di Indonesia pada tahun 1955 memiliki landasan hukum yang diatur melalui ....",
+          options: [
+            "Maklumat Wakil Presiden No. X Tahun 1945",
+            "Undang-Undang Nomor 7 Tahun 1953",
+            "Undang-Undang Dasar Sementara Tahun 1950",
+            "Keputusan Presiden Nomor 150 Tahun 1959",
+            "Undang-Undang Nomor 1 Tahun 1945"
+],
+          k: encodeKey(1),
+          formula: "Landasan Hukum Pemilu 1955 — UU No. 7 Tahun 1953",
+          steps: "Dasar hukum penyelenggaraan Pemilu pertama tahun 1955 disahkan pada masa Kabinet Wilopo melalui Undang-Undang Nomor 7 Tahun 1953."
+        },
+        {
+          topic: "Konferensi Asia Afrika",
+          q: "Konferensi Asia Afrika (KAA) tahun 1955 menghasilkan Dasasila Bandung. Isi prinsip ke-2 dari Dasasila Bandung adalah ....",
+          options: [
+            "menghormati hak-hak dasar manusia dan tujuan-tujuan serta asas-asas yang termuat di dalam Piagam PBB",
+            "menghormati kedaulatan dan integritas teritorial semua bangsa",
+            "mengakui persamaan semua suku bangsa dan persamaan semua bangsa besar maupun kecil",
+            "tidak melakukan intervensi atau campur tangan dalam soal-soal dalam negeri negara lain",
+            "menyelesaikan segala perselisihan internasional dengan jalan damai"
+],
+          k: encodeKey(1),
+          formula: "Prinsip ke-2 Dasasila Bandung (KAA 1955)",
+          steps: "Urutan tiga prinsip pertama Dasasila Bandung: (1) Menghormati hak dasar manusia & Piagam PBB; (2) Menghormati kedaulatan dan integritas teritorial semua bangsa; (3) Mengakui persamaan semua suku bangsa dan negara."
+        },
+        {
+          topic: "Dekrit Presiden 1959",
+          q: "Kegagalan Badan Konstituante dalam menyusun undang-undang dasar baru mendorong Presiden Soekarno mengeluarkan Dekrit Presiden pada tanggal ....",
+          options: [
+            "17 Agustus 1950",
+            "21 Februari 1957",
+            "5 Juli 1959",
+            "17 Agustus 1959",
+            "11 Maret 1966"
+],
+          k: encodeKey(2),
+          formula: "Dekrit Presiden 5 Juli 1959",
+          steps: "Karena Badan Konstituante gagal menyusun UUD baru hingga berlarut-larut, Presiden Soekarno mengeluarkan Dekrit Presiden pada tanggal 5 Juli 1959 yang membubarkan Konstituante dan memberlakukan kembali UUD 1945."
+        },
+        {
+          topic: "Demokrasi Terpimpin",
+          q: "Untuk mengatasi krisis politik dan jatuh bangunnya kabinet pada masa Demokrasi Liberal, pada tanggal 21 Februari 1957 Presiden Soekarno mengajukan gagasan pembaruan sistem politik yang dikenal sebagai ....",
+          options: [
+            "Manifesto Politik (Manipol)",
+            "Konsepsi Presiden 1957",
+            "Dekrit Presiden",
+            "Tri Komando Rakyat (Trikora)",
+            "Nawaksara"
+],
+          k: encodeKey(1),
+          formula: "Konsepsi Presiden 21 Februari 1957",
+          steps: "Pada tanggal 21 Februari 1957, Presiden Soekarno menyampaikan gagasannya di Istana Negara yang disebut Konsepsi Presiden 1957, berisi usulan pembentukan Kabinet Gotong Royong dan Dewan Nasional."
+        },
+        {
+          topic: "Demokrasi Terpimpin",
+          q: "Dalam Konsepsi Presiden 1957, diusulkan pembentukan Kabinet Gotong Royong (kabinet kaki empat) yang mengikutsertakan empat partai besar pemenang Pemilu 1955, yaitu ....",
+          options: [
+            "PNI, Masyumi, NU, dan PKI",
+            "PNI, PSI, Parkindo, dan PKI",
+            "Masyumi, NU, PSII, dan Perti",
+            "PNI, Murba, IPKI, dan NU",
+            "Masyumi, PSI, PKI, dan Partai Katolik"
+],
+          k: encodeKey(0),
+          formula: "Kabinet Kaki Empat (Kabinet Gotong Royong)",
+          steps: "Kabinet Kaki Empat dalam Konsepsi Presiden 1957 adalah kabinet koalisi yang menyertakan empat partai pemenang Pemilu 1955 sebagai empat kaki penopang pemerintahan, yaitu PNI, Masyumi, NU, dan PKI."
+        },
+        {
+          topic: "Demokrasi Terpimpin",
+          q: "Setelah membubarkan DPR hasil Pemilu 1955 karena menolak Rancangan Anggaran Pendapatan dan Belanja Negara (RAPBN) tahun 1960, Presiden Soekarno membentuk lembaga legislatif pengganti bernama ....",
+          options: [
+            "Majelis Permusyawaratan Rakyat Sementara (MPRS)",
+            "Dewan Perwakilan Rakyat Gotong Royong (DPR-GR)",
+            "Dewan Pertimbangan Agung Sementara (DPAS)",
+            "Front Nasional",
+            "Dewan Perancang Nasional (Depernas)"
+],
+          k: encodeKey(1),
+          formula: "Pembubaran DPR Pemilu 1955 & Pembentukan DPR-GR",
+          steps: "Ketika DPR hasil Pemilu 1955 menolak RAPBN 1960 yang diajukan pemerintah, Soekarno membubarkan DPR tersebut (5 Maret 1960) dan menggantinya dengan Dewan Perwakilan Rakyat Gotong Royong (DPR-GR) yang anggotanya ditunjuk langsung oleh Presiden."
+        },
+        {
+          topic: "Ekonomi Demokrasi Terpimpin",
+          q: "Pada masa Demokrasi Terpimpin, pemerintah membentuk lembaga khusus untuk mengatur perekonomian dan melancarkan operasi ekonomi secara terpusat yang bernama ....",
+          options: [
+            "Badan Perancang Pembangunan Nasional (Bappenas)",
+            "Komando Tertinggi Operasi Ekonomi (KOTOE)",
+            "Dewan Ekonomi Nasional (DEN)",
+            "Biro Perancang Negara (BPN)",
+            "Panitia Pemikir Siasat Ekonomi"
+],
+          k: encodeKey(1),
+          formula: "Komando Tertinggi Operasi Ekonomi (KOTOE)",
+          steps: "Pada masa Demokrasi Terpimpin, Presiden Soekarno membentuk Komando Tertinggi Operasi Ekonomi (KOTOE) yang dipimpin langsung oleh Presiden untuk mengendalikan dan menggerakkan ekonomi secara terpusat."
+        },
+        {
+          topic: "Demokrasi Terpimpin",
+          q: "Berdasarkan Keputusan Presiden Nomor 94 Tahun 1962, pemerintah masa Demokrasi Terpimpin membentuk lembaga khusus setingkat kementerian untuk mempersiapkan ajang olahraga internasional seperti Asian Games IV dan GANEFO, yaitu ....",
+          options: [
+            "Komite Olahraga Nasional Indonesia (KONI)",
+            "Departemen Olahraga (Depora)",
+            "Lembaga Pembinaan Olahraga Nasional (LPON)",
+            "Badan Keolahragaan Republik Indonesia (BKRI)",
+            "Kementerian Pendidikan, Pengajaran, dan Kebudayaan"
+],
+          k: encodeKey(1),
+          formula: "Keppres No. 94 Tahun 1962 — Departemen Olahraga (Depora)",
+          steps: "Melalui Keppres No. 94 Tahun 1962, Presiden Soekarno membentuk Departemen Olahraga (Depora) dengan Maladi sebagai menterinya untuk menyiapkan perhelatan Asian Games IV (1962) dan GANEFO (1963)."
+        },
+        {
+          topic: "Pendidikan Demokrasi Terpimpin",
+          q: "Dalam sistem persekolahan nasional yang diatur pada masa Demokrasi Terpimpin, jenjang pendidikan tingkat pertama seperti SLTP, SMP, SMEP, SKKP, ST, dan MTs diperuntukkan bagi kelompok usia ....",
+          options: [
+            "6–12 tahun",
+            "13–15 tahun",
+            "16–18 tahun",
+            "19–22 tahun",
+            "4–6 tahun"
+],
+          k: encodeKey(1),
+          formula: "Sistem Persekolahan Masa Demokrasi Terpimpin — Jenjang SLTP",
+          steps: "Dalam sistem persekolahan nasional masa Demokrasi Terpimpin, pembagian jenjang usia ditetapkan sebagai berikut: SD (6–12 tahun), SLTP/SMP/SMEP/SKKP/ST/MTs (13–15 tahun), dan SLTA (16–18 tahun)."
+        },
+        {
+          topic: "Ancaman Disintegrasi",
+          q: "Untuk menumpas gerakan pemberontakan DI/TII pimpinan Sekarmadji Maridjan Kartosoewirjo di wilayah pegunungan Jawa Barat, TNI menerapkan taktik pengepungan berlapis yang dikenal dengan nama ....",
+          options: [
+            "Operasi Merdeka Timur",
+            "Operasi 17 Agustus",
+            "Taktik Pagar Betis",
+            "Gerakan Benteng Negara",
+            "Operasi Trikora"
+],
+          k: encodeKey(2),
+          formula: "Penumpasan DI/TII Jawa Barat — Taktik Pagar Betis",
+          steps: "Penumpasan DI/TII pimpinan Kartosoewirjo di Jawa Barat dilakukan TNI bersama ratusan ribu rakyat menggunakan Taktik Pagar Betis (mengepung rapat kaki gunung tempat persembunyian pemberontak hingga mempersempit ruang gerak mereka)."
+        },
+        {
+          topic: "Pemilu 1955",
+          q: "Pemilu pertama di Indonesia dilaksanakan pada tahun 1955. Berikut ini merupakan kekuatan politik terbesar pasca Pemilu 1955 adalah ....",
+          options: [
+            "PNI, NU, Masyumi, dan PKI",
+            "PNI, Murba, dan PKI",
+            "PNI, PKI, Masyumi, dan Murba",
+            "PNI, Partai Katolik, dan NU",
+            "PNI, NU, PKI, dan Murba"
+],
+          k: encodeKey(0),
+          formula: "Empat Besar Partai Pemenang Pemilu 1955",
+          steps: "Empat besar partai pemenang Pemilu 1955 secara berurutan perolehan suaranya adalah PNI (22,3%), Masyumi (20,9%), NU (18,4%), dan PKI (16,4%)."
+        },
+        {
+          topic: "Ancaman Disintegrasi",
+          q: "Tujuan sebenarnya gerakan Angkatan Perang Ratu Adil (APRA) adalah ....",
+          options: [
+            "mencari pemimpin yang adil bagi rakyat",
+            "mempertahankan kepentingan Belanda melalui negara boneka ciptaannya",
+            "menciptakan kesejahteraan bagi rakyat melalui seorang ratu adil",
+            "menghancurkan negara Republik Indonesia",
+            "memperjuangkan kepentingan rakyat"
+],
+          k: encodeKey(1),
+          formula: "Tujuan Gerakan APRA (Kapten Raymond Westerling — Januari 1950)",
+          steps: "Di balik mitos Ratu Adil yang dipakai untuk menarik simpati rakyat, tujuan sebenarnya gerakan APRA pimpinan Raymond Westerling adalah mempertahankan bentuk negara federal (khususnya Negara Pasundan) dan mempertahankan tentara KNIL sebagai tentara negara bagian demi kepentingan Belanda."
+        },
+        {
+          topic: "Ekonomi Demokrasi Liberal",
+          q: "Sistem ekonomi Gerakan Banteng berusaha untuk mendorong berkembangnya pengusaha kecil. Program ini direncanakan dengan cara ....",
+          options: [
+            "memberikan kredit kepada pengusaha nasional",
+            "mengadakan kerja sama dengan pengusaha asing",
+            "mengajukan pinjaman kepada lembaga keuangan dunia",
+            "mendirikan bank-bank nasional",
+            "nasionalisasi perusahaan-perusahaan asing"
+],
+          k: encodeKey(0),
+          formula: "Program Gerakan Banteng (Sumitro Djojohadikusumo)",
+          steps: "Program Gerakan Banteng yang digagas Sumitro Djojohadikusumo memberikan bantuan kredit (pinjaman modal) serta kemudahan lisensi impor khusus bagi pengusaha pribumi agar mampu bersaing dengan pengusaha asing."
+        },
+        {
+          topic: "Demokrasi Liberal",
+          q: "Dalam sejarah perjalanan pemerintahan, Indonesia pernah mempraktikkan sistem demokrasi liberal. Hal ini dirasa wajar karena ....",
+          options: [
+            "banyak pemimpin bangsa yang berpandangan liberal",
+            "sesuai dengan semangat konstitusi yang berlaku saat itu yaitu UUDS 1950",
+            "terlalu banyak partai politik yang ikut dalam pemerintahan",
+            "Indonesia pada saat itu lebih pro-Barat",
+            "dasar negara Indonesia menganut paham liberal"
+],
+          k: encodeKey(1),
+          formula: "Landasan Konstitusional Demokrasi Liberal (1950–1959)",
+          steps: "Penerapan sistem demokrasi liberal (parlementer) pada 1950–1959 dianggap wajar karena memang sesuai dengan sistem pemerintahan yang diatur oleh konstitusi yang berlaku saat itu, yakni UUDS 1950."
+        },
+        {
+          topic: "Politik Luar Negeri",
+          q: "Pada pelaksanaan sistem Demokrasi Terpimpin, politik luar negeri Indonesia dapat digambarkan sebagai ....",
+          options: [
+            "politik luar negeri yang bebas aktif",
+            "politik luar negeri yang menguntungkan bangsa Indonesia",
+            "politik luar negeri yang memihak Blok Barat",
+            "politik luar negeri yang memihak Blok Timur",
+            "politik luar negeri yang tidak memihak blok"
+],
+          k: encodeKey(3),
+          formula: "Arah Politik Luar Negeri Masa Demokrasi Terpimpin (1959–1965)",
+          steps: "Pada masa Demokrasi Terpimpin, politik luar negeri Indonesia menyimpang dari prinsip bebas aktif karena bersikap konfrontatif terhadap negara Barat/kapitalis (OLDEFO) dan cenderung memihak Blok Timur (membentuk Poros Jakarta–Peking–Pyongyang)."
+        },
+        {
+          topic: "Dekrit Presiden 1959",
+          q: "Dekrit Presiden membawa dampak besar dalam perpolitikan di Indonesia. Pengaruh Dekrit Presiden yang menyangkut kedudukan presiden dan MPR adalah ....",
+          options: [
+            "kedudukan MPR di atas presiden",
+            "kedudukan MPR sejajar dengan presiden",
+            "kedudukan presiden di atas MPR",
+            "MPR tidak dapat memberhentikan presiden",
+            "MPR memiliki hak mengangkat presiden seumur hidup"
+],
+          k: encodeKey(2),
+          formula: "Dampak Dekrit Presiden 5 Juli 1959 terhadap Lembaga Negara",
+          steps: "Pasca Dekrit Presiden 5 Juli 1959, Presiden Soekarno membentuk MPRS dan mengangkat sendiri seluruh anggotanya melalui Penetapan Presiden. Secara praktik politik saat itu, kedudukan Presiden berada di atas MPR."
+        },
+        {
+          topic: "Politik Mercusuar",
+          q: "Pada masa Demokrasi Terpimpin pemerintah melaksanakan proyek mercusuar seperti GANEFO (<i>Games of the New Emerging Forces</i>) dan CONEFO (<i>Conference of New Emerging Forces</i>) dengan tujuan ....",
+          options: [
+            "membuktikan pada dunia bahwa Indonesia telah mampu",
+            "mengangkat derajat bangsa Indonesia yang sejajar dengan negara maju",
+            "menghindari serangan kembali dari para penguasa kolonial",
+            "menghentikan segala tindakan pemerintah kolonial di wilayah Asia",
+            "mengangkat Indonesia menjadi pemimpin dunia"
+],
+          k: encodeKey(1),
+          formula: "Tujuan Proyek Politik Mercusuar (GANEFO & CONEFO)",
+          steps: "Proyek mercusuar seperti pembangunan Gelora Bung Karno, Monas, penyelenggaraan GANEFO, dan pembangunan gedung CONEFO bertujuan menjadikan Indonesia sebagai pusat/pemimpin bagi negara-negara berkembang (NEFO) serta mengangkat derajat dan prestise bangsa Indonesia agar sejajar dengan negara maju di mata dunia."
+        }
+      ];
+
+      // Fisher-Yates Shuffle untuk mengacak urutan soal setiap kali web dibuka/diulang
+      function shuffleArray(list) {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = temp;
+        }
+        return arr;
+      }
+
+      let questions = shuffleArray(rawQuestions);
+      const letters = ["A", "B", "C", "D", "E"];
+      let currentIndex = 0;
+      let userAnswers = new Array(questions.length).fill(null);
+      let revealedQuestions = new Array(questions.length).fill(false);
+      let isSubmitted = false;
+      let studyMode = false;
+
+      const elWelcomePopup = document.getElementById("welcomePopup");
+      const elBtnClosePopup = document.getElementById("btnClosePopup");
+      const elBtnStartQuiz = document.getElementById("btnStartQuiz");
+      const elBtnOpenDonate = document.getElementById("btnOpenDonate");
+
+      const elResultScreen = document.getElementById("resultScreen");
+      const elQuizMainGrid = document.getElementById("quizMainGrid");
+      const elMobileToolbar = document.getElementById("mobileToolbar");
+
+      const elQuestionBadge = document.getElementById("questionBadge");
+      const elQuestionTopic = document.getElementById("questionTopic");
+      const elQuestionText = document.getElementById("questionText");
+      const elOptionsList = document.getElementById("optionsList");
+      const elFinishPrompt = document.getElementById("finishPrompt");
+      const elFinishPromptText = document.getElementById("finishPromptText");
+      const elBtnPromptSeeScore = document.getElementById("btnPromptSeeScore");
+
+      const elExplanationBox = document.getElementById("explanationBox");
+      const elFormulaText = document.getElementById("formulaText");
+      const elExplanationSteps = document.getElementById("explanationSteps");
+      const elNavGrid = document.getElementById("navGrid");
+
+      const elProgressFill = document.getElementById("progressFill");
+      const elAnsweredLabel = document.getElementById("answeredLabel");
+      const elPercentLabel = document.getElementById("percentLabel");
+      const elMobileProgressFill = document.getElementById("mobileProgressFill");
+      const elMobileAnsweredLabel = document.getElementById("mobileAnsweredLabel");
+      const elMobilePercentLabel = document.getElementById("mobilePercentLabel");
+
+      const elBtnPrev = document.getElementById("btnPrev");
+      const elBtnNext = document.getElementById("btnNext");
+      const elBtnNextLabel = document.getElementById("btnNextLabel");
+      const elBtnCheckSingle = document.getElementById("btnCheckSingle");
+      const elBtnToggleStudy = document.getElementById("btnToggleStudy");
+      const elStudyBtnLabel = document.getElementById("studyBtnLabel");
+      const elBtnHeaderGrade = document.getElementById("btnHeaderGrade");
+      const elHeaderGradeLabel = document.getElementById("headerGradeLabel");
+
+      const elSidebarDrawer = document.getElementById("sidebarDrawer");
+      const elBtnOpenNavDrawer = document.getElementById("btnOpenNavDrawer");
+      const elBtnCloseNavDrawer = document.getElementById("btnCloseNavDrawer");
+      const elBtnDrawerSeeScore = document.getElementById("btnDrawerSeeScore");
+      const elBtnDrawerReset = document.getElementById("btnDrawerReset");
+      const elBtnReviewAnswers = document.getElementById("btnReviewAnswers");
+      const elBtnResetFromResult = document.getElementById("btnResetFromResult");
+
+      function openWelcomePopup() {
+        elWelcomePopup.classList.add("open");
+      }
+
+      function closeWelcomePopup() {
+        elWelcomePopup.classList.remove("open");
+      }
+
+      elBtnClosePopup.addEventListener("click", closeWelcomePopup);
+      elBtnStartQuiz.addEventListener("click", closeWelcomePopup);
+      elBtnOpenDonate.addEventListener("click", openWelcomePopup);
+      elWelcomePopup.addEventListener("click", function (e) {
+        if (e.target === elWelcomePopup) closeWelcomePopup();
+      });
+
+      elBtnOpenNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.add("mobile-open");
+      });
+
+      elBtnCloseNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.remove("mobile-open");
+      });
+
+      elSidebarDrawer.addEventListener("click", function (e) {
+        if (e.target === elSidebarDrawer) {
+          elSidebarDrawer.classList.remove("mobile-open");
+        }
+      });
+
+      function getCheckSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+      }
+
+      function getCrossSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+      }
+
+      function showResultScreen() {
+        isSubmitted = true;
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        let correct = 0;
+        let wrong = 0;
+        let empty = 0;
+
+        userAnswers.forEach(function (ans, idx) {
+          const correctIdx = decodeKey(questions[idx].k);
+          if (ans === null) {
+            empty++;
+          } else if (ans === correctIdx) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        });
+
+        const score = Math.round((correct / questions.length) * 100);
+        document.getElementById("scoreValue").textContent = score;
+        document.getElementById("correctCount").textContent = `${correct} Benar`;
+        document.getElementById("wrongCount").textContent = `${wrong} Salah`;
+        document.getElementById("emptyCount").textContent = `${empty} Kosong`;
+
+        let predicate = "Perlu Latihan Lagi";
+        if (score >= 90) predicate = "Sangat Memuaskan";
+        else if (score >= 75) predicate = "Tuntas & Baik";
+        else if (score >= 60) predicate = "Cukup Baik";
+        document.getElementById("gradePredicate").textContent = predicate;
+
+        elQuizMainGrid.style.display = "none";
+        elMobileToolbar.style.display = "none";
+        elResultScreen.classList.add("visible");
+        elHeaderGradeLabel.textContent = "Lihat Nilai";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function returnToQuizReview(targetIndex) {
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+        currentIndex = typeof targetIndex === "number" ? targetIndex : 0;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetAll() {
+        questions = shuffleArray(rawQuestions);
+        currentIndex = 0;
+        userAnswers = new Array(questions.length).fill(null);
+        revealedQuestions = new Array(questions.length).fill(false);
+        isSubmitted = false;
+        studyMode = false;
+        elBtnToggleStudy.classList.remove("active");
+        elStudyBtnLabel.textContent = "Pembahasan";
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+
+        updateProgress();
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderNavGrid() {
+        elNavGrid.innerHTML = "";
+        questions.forEach(function (_, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "nav-num";
+          btn.textContent = idx + 1;
+          if (idx === currentIndex) btn.classList.add("current");
+
+          if (isSubmitted) {
+            const correctIdx = decodeKey(questions[idx].k);
+            if (userAnswers[idx] === correctIdx) {
+              btn.classList.add("graded-correct");
+            } else if (userAnswers[idx] !== null) {
+              btn.classList.add("graded-wrong");
+            }
+          } else if (userAnswers[idx] !== null) {
+            btn.classList.add("answered");
+          }
+
+          btn.addEventListener("click", function () {
+            currentIndex = idx;
+            elSidebarDrawer.classList.remove("mobile-open");
+            renderQuestion();
+          });
+          elNavGrid.appendChild(btn);
+        });
+      }
+
+      function updateProgress() {
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const pct = Math.round((answeredCount / questions.length) * 100);
+
+        elProgressFill.style.width = `${pct}%`;
+        elAnsweredLabel.textContent = `${answeredCount} / ${questions.length} Terjawab`;
+        elPercentLabel.textContent = `${pct}%`;
+
+        elMobileProgressFill.style.width = `${pct}%`;
+        elMobileAnsweredLabel.textContent = `${answeredCount}/${questions.length} Terjawab`;
+        elMobilePercentLabel.textContent = `${pct}%`;
+      }
+
+      function renderQuestion() {
+        const item = questions[currentIndex];
+        const correctIdx = decodeKey(item.k);
+        const selected = userAnswers[currentIndex];
+        const showKey = isSubmitted || studyMode || revealedQuestions[currentIndex];
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const allAnswered = answeredCount === questions.length;
+        const isLastQuestion = currentIndex === questions.length - 1;
+
+        elQuestionBadge.textContent = `Soal ${currentIndex + 1} dari ${questions.length}`;
+        elQuestionTopic.textContent = item.topic;
+        elQuestionText.innerHTML = item.q;
+
+        elOptionsList.innerHTML = "";
+        item.options.forEach(function (optText, optIdx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-item";
+
+          let statusIcon = "";
+
+          if (showKey) {
+            btn.classList.add("locked");
+            if (optIdx === correctIdx) {
+              btn.classList.add("correct");
+              statusIcon = getCheckSvg();
+            } else if (selected === optIdx && selected !== correctIdx) {
+              btn.classList.add("wrong");
+              statusIcon = getCrossSvg();
+            }
+          } else if (selected === optIdx) {
+            btn.classList.add("selected");
+          }
+
+          btn.innerHTML = `
+            <span class="option-letter">${letters[optIdx]}</span>
+            <span class="option-label">${optText}</span>
+            <span class="option-status-icon">${statusIcon}</span>
+          `;
+
+          btn.addEventListener("click", function () {
+            if (isSubmitted) return;
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          });
+
+          elOptionsList.appendChild(btn);
+        });
+
+        if (!isSubmitted && (allAnswered || (isLastQuestion && selected !== null))) {
+          elFinishPromptText.textContent = allAnswered
+            ? `Seluruh ${questions.length} soal telah terjawab. Lanjut untuk melihat nilai akhir?`
+            : `Kamu sudah di soal terakhir (${answeredCount}/${questions.length} terjawab).`;
+          elFinishPrompt.classList.add("visible");
+        } else {
+          elFinishPrompt.classList.remove("visible");
+        }
+
+        if (showKey) {
+          elFormulaText.innerHTML = `Konsep Kunci: ${item.formula}`;
+          elExplanationSteps.innerHTML = `<strong>Kunci (${letters[correctIdx]}):</strong> ${item.steps}`;
+          elExplanationBox.classList.add("visible");
+        } else {
+          elExplanationBox.classList.remove("visible");
+        }
+
+        elBtnPrev.disabled = currentIndex === 0;
+
+        if (isLastQuestion) {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.add("success");
+          elBtnNextLabel.textContent = "Lihat Nilai";
+        } else {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.remove("success");
+          elBtnNextLabel.textContent = "Selanjutnya";
+        }
+
+        renderNavGrid();
+      }
+
+      elBtnPrev.addEventListener("click", function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      elBtnNext.addEventListener("click", function () {
+        if (currentIndex < questions.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        } else {
+          showResultScreen();
+        }
+      });
+
+      elBtnCheckSingle.addEventListener("click", function () {
+        revealedQuestions[currentIndex] = !revealedQuestions[currentIndex];
+        renderQuestion();
+      });
+
+      elBtnToggleStudy.addEventListener("click", function () {
+        studyMode = !studyMode;
+        elBtnToggleStudy.classList.toggle("active", studyMode);
+        elStudyBtnLabel.textContent = studyMode ? "Pembahasan Aktif" : "Pembahasan";
+        if (elResultScreen.classList.contains("visible")) {
+          returnToQuizReview(currentIndex);
+        } else {
+          renderQuestion();
+        }
+      });
+
+      elBtnHeaderGrade.addEventListener("click", showResultScreen);
+      elBtnPromptSeeScore.addEventListener("click", showResultScreen);
+      elBtnDrawerSeeScore.addEventListener("click", showResultScreen);
+
+      elBtnReviewAnswers.addEventListener("click", function () { returnToQuizReview(0); });
+      elBtnResetFromResult.addEventListener("click", resetAll);
+      elBtnDrawerReset.addEventListener("click", resetAll);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          if (elWelcomePopup.classList.contains("open")) {
+            closeWelcomePopup();
+            return;
+          }
+          if (elSidebarDrawer.classList.contains("mobile-open")) {
+            elSidebarDrawer.classList.remove("mobile-open");
+            return;
+          }
+        }
+        if (elWelcomePopup.classList.contains("open") || elResultScreen.classList.contains("visible")) return;
+
+        if (e.key === "ArrowRight") {
+          if (currentIndex < questions.length - 1) {
+            currentIndex++;
+            renderQuestion();
+          } else {
+            showResultScreen();
+          }
+        } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        } else if (!isSubmitted && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          const keyUpper = e.key.toUpperCase();
+          const optIdx = letters.indexOf(keyUpper);
+          if (optIdx !== -1) {
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          }
+        }
+      });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        openWelcomePopup();
+      });
+
+      updateProgress();
+      renderQuestion();
+    })();
+  </script>
+</body>
+</html>
