@@ -1062,7 +1062,7 @@
         </div>
         <div class="brand-text">
           <h1>Latihan Sejarah Indonesia XII</h1>
-          <p>50 Soal Acak Pilihan Ganda &bull; Awal Kemerdekaan &ndash; Demokrasi Terpimpin</p>
+          <p>50 Soal &amp; Opsi Acak PG &bull; Awal Kemerdekaan &ndash; Demokrasi Terpimpin</p>
         </div>
       </div>
 
@@ -1126,7 +1126,7 @@
       <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
       <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal</h2>
       <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
-        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan soal acak baru.
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan soal dan pilihan acak baru.
       </p>
 
       <div class="result-stats-row">
@@ -1336,17 +1336,17 @@
       const rawQuestions = [
         {
           topic: "Awal Kemerdekaan",
-          q: "Salah satu poin penting yang dideklarasikan dalam Piagam Atlantik (1941) oleh Franklin D. Roosevelt dan Winston Churchill yang menjadi inspirasi bagi bangsa-bangsa terjajah di Asia-Afrika adalah ....",
+          q: "Berikut ini merupakan prinsip-prinsip penting yang tercantum dalam deklarasi Piagam Atlantik (<i>Atlantic Charter</i>) tahun 1941 oleh Franklin D. Roosevelt dan Winston Churchill, <strong>kecuali</strong> ....",
           options: [
-            "penghapusan seluruh sistem monarki di kawasan Eropa dan Asia",
-            "pembentukan pasukan perdamaian dunia di bawah kendali Amerika Serikat",
+            "tidak melakukan perluasan wilayah tanpa persetujuan penduduk setempat",
             "pengakuan hak setiap bangsa untuk menentukan nasibnya sendiri (<i>self-determination</i>)",
             "pembagian wilayah jajahan eks Blok Poros kepada negara-negara pemenang perang",
-            "pemberian bantuan dana rekonstruksi ekonomi tanpa syarat bagi negara berkembang"
-],
+            "kebebasan setiap negara untuk ikut serta dalam perdagangan dunia",
+            "mewujudkan perdamaian dunia yang memungkinkan setiap bangsa hidup bebas dari rasa takut dan kekurangan"
+          ],
           k: encodeKey(2),
-          formula: "Piagam Atlantik (14 Agustus 1941) — Hak Menentukan Nasib Sendiri",
-          steps: "Piagam Atlantik memuat 8 poin kesepakatan antara AS dan Inggris. Poin terpenting yang memicu semangat kemerdekaan negara-negara Asia-Afrika adalah pengakuan hak setiap bangsa untuk menentukan nasibnya sendiri (<i>right of self-determination</i>)."
+          formula: "Isi Piagam Atlantik (14 Agustus 1941) — Pengecualian",
+          steps: "Piagam Atlantik berisi 8 prinsip perdamaian dunia antara AS dan Inggris, seperti tidak melakukan perluasan wilayah, hak menentukan nasib sendiri (<i>self-determination</i>), kebebasan berdagang, serta bebas dari rasa takut dan kekurangan. Pembagian wilayah jajahan kepada Sekutu tidak termasuk di dalamnya."
         },
         {
           topic: "Pembentukan Pemerintahan",
@@ -1357,24 +1357,24 @@
             "badan usaha milik negara",
             "perwakilan diplomatik luar negeri",
             "markas besar tentara keamanan"
-],
+          ],
           k: encodeKey(1),
           formula: "Sidang PPKI 18 Agustus 1945 — KNIP & KNID",
           steps: "Sesuai keputusan sidang PPKI tanggal 18 Agustus 1945, selain Komite Nasional Indonesia Pusat (KNIP) di ibu kota, dibentuk pula Komite Nasional Indonesia Daerah (KNID) di setiap provinsi/daerah untuk membantu tugas kepala daerah sebelum terbentuknya DPRD."
         },
         {
           topic: "Awal Kemerdekaan",
-          q: "Perubahan sistem pemerintahan Indonesia dari presidensial menjadi parlementer pada November 1945 ditandai dengan terbentuknya kabinet pertama yang dipimpin oleh perdana menteri ....",
+          q: "Perubahan sistem pemerintahan Indonesia dari presidensial menjadi parlementer setelah keluarnya Maklumat Pemerintah tanggal 14 November 1945 ditandai dengan terbentuknya kabinet parlementer pertama yang bernama ....",
           options: [
-            "Amir Sjarifuddin",
-            "Mohammad Hatta",
-            "Sutan Syahrir",
-            "Mohammad Natsir",
-            "Ali Sastroamidjojo"
-],
+            "Kabinet Amir Sjarifuddin I",
+            "Kabinet Presidensial",
+            "Kabinet Syahrir I",
+            "Kabinet Natsir",
+            "Kabinet Hatta I"
+          ],
           k: encodeKey(2),
           formula: "Maklumat Pemerintah 14 November 1945 — Kabinet Syahrir I",
-          steps: "Setelah keluarnya Maklumat Pemerintah tanggal 14 November 1945, sistem pemerintahan berubah dari presidensial menjadi parlementer. Sutan Syahrir ditunjuk sebagai Perdana Menteri pertama yang memimpin Kabinet Syahrir I."
+          steps: "Setelah keluarnya Maklumat Pemerintah tanggal 14 November 1945, sistem pemerintahan berubah dari presidensial menjadi parlementer yang ditandai dengan terbentuknya Kabinet Syahrir I di bawah pimpinan Perdana Menteri Sutan Syahrir."
         },
         {
           topic: "Kekosongan Kekuasaan",
@@ -1385,7 +1385,7 @@
             "mempersiapkan serangan balasan gerilya terhadap pasukan Sekutu dari wilayah pedalaman",
             "memulangkan seluruh warga sipil Jepang melalui pelabuhan-pelabuhan kecil di pedesaan",
             "membantu pemerintah RI menata kembali sistem administrasi pemerintahan di daerah"
-],
+          ],
           k: encodeKey(1),
           formula: "Kewajiban Status Quo Jepang Pasca-Menyerah (15 Agustus 1945)",
           steps: "Berdasarkan perjanjian penyerahan kalah kepada Sekutu, Jepang wajib menjaga <i>status quo</i> (keadaan seperti semula) di Indonesia sampai pasukan Sekutu datang. Menarik diri dari perkotaan adalah taktik Jepang menghindari bentrokan terbuka dengan rakyat Indonesia yang sedang melucuti senjata mereka."
@@ -1399,7 +1399,7 @@
             "penutupan seluruh bank milik pemerintah oleh pasukan Sekutu di Jakarta",
             "gagal panen raya di seluruh pulau Jawa akibat kemarau panjang",
             "penghapusan pajak ekspor-impor oleh Kementerian Keuangan RI"
-],
+          ],
           k: encodeKey(1),
           formula: "Hiperinflasi Awal Kemerdekaan — Peredaran Tiga Mata Uang",
           steps: "Pemerintah belum memiliki mata uang sendiri sehingga tiga mata uang lama—uang De Javasche Bank, uang pemerintah Hindia Belanda, dan uang pendudukan Jepang (yang jumlahnya sangat banyak karena terus dicetak)—beredar bersamaan tanpa kendali, memicu hiperinflasi."
@@ -1413,7 +1413,7 @@
             "meruntuhkan perekonomian RI agar rakyat gelisah dan tidak percaya kepada pemerintah",
             "melindungi kapal-kapal dagang Sekutu dari serangan bajak laut di Selat Malaka",
             "mengalihkan seluruh jalur ekspor rempah-rempah Indonesia menuju pelabuhan Singapura"
-],
+          ],
           k: encodeKey(2),
           formula: "Blokade Laut Belanda (NICA) sejak November 1945",
           steps: "Belanda (NICA) menutup pintu keluar-masuk perdagangan RI agar kas negara kosong, barang kebutuhan pokok langka, dan rakyat mengalami kesulitan ekonomi. Tujuannya agar rakyat kecewa lalu berbalik membenci pemerintah RI yang baru berdiri."
@@ -1427,7 +1427,7 @@
             "industri manufaktur dan tekstil",
             "jasa transportasi laut dan perbankan",
             "pajak penghasilan pegawai negeri"
-],
+          ],
           k: encodeKey(1),
           formula: "Struktur Ekonomi RI Awal Kemerdekaan — Sektor Agraris",
           steps: "Pada awal kemerdekaan, industri dan pertambangan masih dikuasai Jepang/Sekutu atau rusak akibat perang, sementara pajak belum berjalan. Satu-satunya sektor yang langsung menghasilkan komoditas ekspor dan pemasukan negara adalah pertanian dan perkebunan."
@@ -1441,7 +1441,7 @@
             "Oeang Repoeblik Indonesia",
             "uang De Javasche Bank",
             "uang Hindia Belanda"
-],
+          ],
           k: encodeKey(2),
           formula: "Penerbitan Oeang Repoeblik Indonesia (ORI) — 30 Oktober 1946",
           steps: "Untuk menggantikan uang Jepang dan menstabilkan nilai tukar, pemerintah RI resmi mengedarkan Oeang Repoeblik Indonesia (ORI) mulai tanggal 30 Oktober 1946."
@@ -1455,7 +1455,7 @@
             "bahan pakaian dan obat-obatan",
             "mesin percetakan uang dan kertas",
             "tenaga ahli pertanian dan irigasi"
-],
+          ],
           k: encodeKey(2),
           formula: "Diplomasi Beras Indonesia–India (1946)",
           steps: "Sebagai balasan atas bantuan 500.000 ton beras dari Indonesia untuk mengatasi kelaparan di India, pemerintah India mengirimkan bantuan barang yang sangat dibutuhkan rakyat Indonesia akibat blokade Belanda, yaitu bahan pakaian dan obat-obatan."
@@ -1469,7 +1469,7 @@
             "Ir. Darmawan Mangunkusumo",
             "Sjafruddin Prawiranegara",
             "Dr. A.K. Gani"
-],
+          ],
           k: encodeKey(1),
           formula: "Kasimo Plan (Rencana Produksi Tiga Tahun 1948–1950)",
           steps: "Program swasembada pangan tiga tahun (1948–1950) yang dikenal sebagai Kasimo Plan disusun oleh Menteri Urusan Bahan Makanan, I.J. Kasimo (Ignatius Joseph Kasimo)."
@@ -1483,7 +1483,7 @@
             "Jusuf Wibisono",
             "Mr. A.A. Maramis",
             "Sjafruddin Prawiranegara"
-],
+          ],
           k: encodeKey(0),
           formula: "Program Pinjaman Nasional (1946) — Kementerian Keuangan",
           steps: "Program Pinjaman Nasional (1946) yang menghimpun dana pinjaman dari rakyat melalui Bank Tabungan Pos dan pegadaian dipimpin oleh Menteri Keuangan saat itu, Ir. Surachman."
@@ -1497,7 +1497,7 @@
             "Ir. Surachman",
             "Mr. Assaat",
             "Wilopo"
-],
+          ],
           k: encodeKey(1),
           formula: "Konferensi Ekonomi Februari 1946 di Solo",
           steps: "Konferensi Ekonomi Februari 1946 di Solo untuk membahas masalah produksi, distribusi pangan, dan status perkebunan diprakarsai dan dipimpin oleh Menteri Kemakmuran, Ir. Darmawan Mangunkusumo."
@@ -1511,7 +1511,7 @@
             "Jenderal Soedirman",
             "Sri Sultan Hamengkubuwono IX",
             "Dr. Sudarsono"
-],
+          ],
           k: encodeKey(1),
           formula: "Pemerintahan Darurat Republik Indonesia (PDRI) — 19 Desember 1948",
           steps: "Sesaat sebelum ditangkap Belanda pada Agresi Militer II (19 Desember 1948), Presiden Soekarno mengirim radiogram mandat kepada Menteri Kemakmuran Sjafruddin Prawiranegara yang sedang berada di Bukittinggi (Sumatra Barat) untuk membentuk Pemerintahan Darurat Republik Indonesia (PDRI)."
@@ -1525,7 +1525,7 @@
             "Badan Keamanan Rakyat (BKR)",
             "Barisan Pelopor Indonesia (BPI)",
             "Tentara Republik Indonesia (TRI)"
-],
+          ],
           k: encodeKey(2),
           formula: "Sidang PPKI III (22 Agustus 1945) — Pembentukan BKR",
           steps: "Pada sidang PPKI ketiga tanggal 22 Agustus 1945, pemerintah membentuk Badan Keamanan Rakyat (BKR) sebagai bagian dari Badan Penolong Keluarga Korban Perang (BPKKP) agar tidak memancing kecurigaan Sekutu dan Jepang."
@@ -1539,7 +1539,7 @@
             "Kaprawi",
             "Jenderal Soedirman",
             "Gatot Soebroto"
-],
+          ],
           k: encodeKey(2),
           formula: "Pimpinan Badan Keamanan Rakyat (BKR) Pusat",
           steps: "Presiden Soekarno menunjuk Kaprawi (mantan perwira PETA) sebagai ketua/komandan BKR Pusat, didampingi Sutalaksana sebagai wakil ketua."
@@ -1553,7 +1553,7 @@
             "A.H. Nasution",
             "T.B. Simatupang",
             "Bambang Sugeng"
-],
+          ],
           k: encodeKey(1),
           formula: "Pembentukan TKR (5 Oktober 1945) — Kepala Staf Umum",
           steps: "Ketika BKR diubah menjadi Tentara Keamanan Rakyat (TKR) pada 5 Oktober 1945, Supriyadi diangkat sebagai Panglima Tertinggi (namun tidak pernah muncul karena hilang pasca pemberontakan PETA Blitar), sedangkan tugas menyusun organisasi tentara dijalankan oleh Kepala Staf Umum TKR, Oerip Soemohardjo."
@@ -1567,7 +1567,7 @@
             "pemberontakan separatis bersenjata di seluruh wilayah Indonesia Timur",
             "invasi pasukan Inggris yang ingin menjadikan Jawa sebagai koloni mahkota",
             "blokade udara yang dilakukan oleh angkatan udara Australia"
-],
+          ],
           k: encodeKey(1),
           formula: "Kedatangan AFNEI yang Diboncengi NICA",
           steps: "Selain melucuti tentara Jepang, ancaman terbesar bagi kedaulatan RI adalah kedatangan pasukan Sekutu (AFNEI) yang ternyata diboncengi oleh NICA (<i>Netherlands Indies Civil Administration</i>) yang berniat menegakkan kembali kekuasaan kolonial Belanda."
@@ -1581,7 +1581,7 @@
             "Sekutu membawa ribuan pekerja paksa dari India untuk menggantikan buruh lokal",
             "pasukan Sekutu menuntut agar ibu kota Indonesia dipindahkan ke Surabaya",
             "Sekutu melarang pengibaran bendera Merah Putih di seluruh kedutaan asing"
-],
+          ],
           k: encodeKey(1),
           formula: "Kekhawatiran Nasionalis terhadap Misi Sekutu & NICA",
           steps: "Kelompok nasionalis curiga bahwa misi Sekutu melucuti tentara Jepang dan membebaskan tawanan perang Eropa (APWI) dimanfaatkan oleh Belanda (NICA) untuk mempersenjatai kembali bekas tentara KNIL guna menjajah Indonesia."
@@ -1595,7 +1595,7 @@
             "21 September 1945",
             "10 Oktober 1945",
             "28 Oktober 1945"
-],
+          ],
           k: encodeKey(2),
           formula: "Perebutan Kekuasaan dari Jepang di Malang — 21 September 1945",
           steps: "Perebutan kekuasaan dan pelucutan senjata tentara Jepang di Kota Malang (termasuk markas Kempeitai dan pangkalan udara Bugis) terjadi pada tanggal 21 September 1945."
@@ -1609,7 +1609,7 @@
             "Brigadir Jenderal A.W.S. Mallaby",
             "Mayor Jenderal E.C. Mansergh",
             "Jenderal Douglas MacArthur"
-],
+          ],
           k: encodeKey(1),
           formula: "Panglima Tertinggi SEAC (South East Asia Command)",
           steps: "Komando Asia Tenggara Sekutu atau SEAC (<i>South East Asia Command</i>) dipimpin oleh Panglima Tertinggi Laksamana Lord Louis Mountbatten (sedangkan Letjen Sir Philip Christison adalah panglima AFNEI yang bertugas khusus di Indonesia)."
@@ -1623,7 +1623,7 @@
             "10 November 1945 pukul 12.00 WIB",
             "11 November 1945 pukul 06.00 WIB",
             "15 November 1945 pukul 00.00 WIB"
-],
+          ],
           k: encodeKey(1),
           formula: "Ultimatum Mayjen E.C. Mansergh — 10 November 1945 Pukul 06.00 WIB",
           steps: "Ultimatum Mayor Jenderal E.C. Mansergh dikeluarkan pada 9 November 1945 dan memberi batas waktu penyerahan senjata seluruh rakyat Surabaya paling lambat pukul 06.00 pagi tanggal 10 November 1945."
@@ -1637,7 +1637,7 @@
             "tentara Sekutu melarang petani di wilayah Ambarawa memanen hasil pertanian mereka",
             "pasukan Inggris menawan Gubernur Jawa Tengah Wongsonegoro tanpa alasan jelas",
             "Belanda memaksakan berlakunya mata uang NICA secara paksa di pasar-pasar Ambarawa"
-],
+          ],
           k: encodeKey(1),
           formula: "Latar Belakang Pertempuran Ambarawa (November–Desember 1945)",
           steps: "Pasukan Sekutu yang awalnya diizinkan masuk ke Magelang dan Ambarawa untuk mengurus tawanan perang ternyata melanggar kesepakatan dengan membebaskan serta mempersenjatai tawanan Belanda (eks-KNIL), sehingga memicu kemarahan TKR dan rakyat."
@@ -1651,7 +1651,7 @@
             "Letnan Kolonel Soeharto",
             "Mayor Jenderal Moestopo",
             "Kolonel A.H. Nasution"
-],
+          ],
           k: encodeKey(1),
           formula: "Tokoh Pimpinan Pertempuran Ambarawa — Kolonel Soedirman",
           steps: "Setelah Komandan Resimen Banyumas Letkol Isdiman gugur dalam pertempuran, pimpinan pasukan TKR langsung diambil alih oleh Kolonel Soedirman (Panglima Divisi V Banyumas) yang kemudian memenangkan pertempuran dengan taktik gelar Supit Urang."
@@ -1665,7 +1665,7 @@
             "I Gusti Ngurah Rai",
             "Untung Surapati",
             "I Made Pica"
-],
+          ],
           k: encodeKey(2),
           formula: "Puputan Margarana Bali (20 November 1946) — I Gusti Ngurah Rai",
           steps: "Perang habis-habisan (puputan) di Desa Marga, Tabanan, Bali (Puputan Margarana) pada 20 November 1946 dipimpin oleh Komandan Resimen Ngurah Rai, Letkol I Gusti Ngurah Rai."
@@ -1679,7 +1679,7 @@
             "adanya pemisahan garis demarkasi yang dikenal dengan nama Garis Van Mook",
             "pengakuan kedaulatan Republik Indonesia oleh Belanda secara <i>de facto</i>, meliputi Sumatra, Jawa, dan Madura",
             "Republik Indonesia merupakan bagian dari RIS"
-],
+          ],
           k: encodeKey(3),
           formula: "Isi Perundingan Linggarjati — Pengakuan De Facto Wilayah RI",
           steps: "Pasal 1 Perundingan Linggarjati menyatakan bahwa Belanda mengakui secara <i>de facto</i> wilayah Republik Indonesia yang meliputi Sumatra, Jawa, dan Madura."
@@ -1693,7 +1693,7 @@
             "Kapten Raymond Westerling",
             "Perdana Menteri Willem Drees",
             "Dr. J.H. van Roijen"
-],
+          ],
           k: encodeKey(1),
           formula: "Agresi Militer Belanda I (Operatie Product — 21 Juli 1947)",
           steps: "Agresi Militer Belanda I (<i>Operatie Product</i>) pada 21 Juli 1947 diperintahkan dan dipimpin oleh Letnan Gubernur Jenderal Belanda, Hubertus Johannes van Mook (dibantu Jenderal Spoor sebagai panglima lapangan)."
@@ -1707,7 +1707,7 @@
             "Belgia, Inggris, dan Australia",
             "Amerika Serikat, Prancis, dan Mesir",
             "Amerika Serikat, Inggris, dan Belgia"
-],
+          ],
           k: encodeKey(1),
           formula: "Anggota Komisi Tiga Negara (KTN / Committee of Good Offices)",
           steps: "Komisi Tiga Negara (KTN) terdiri dari tiga anggota: Australia (dipilih Indonesia), Belgia (dipilih Belanda), dan Amerika Serikat (pihak netral yang dipilih oleh Australia dan Belgia)."
@@ -1721,7 +1721,7 @@
             "Jawa Tengah, Yogyakarta, dan sebagian Sumatra",
             "Yogyakarta dan Surakarta saja",
             "Sumatra bagian selatan dan Jawa Timur"
-],
+          ],
           k: encodeKey(2),
           formula: "Wilayah RI dalam Perjanjian Renville (Garis Van Mook)",
           steps: "Perjanjian Renville memaksa Indonesia mengakui Garis Van Mook, sehingga wilayah RI menyempit dan Belanda hanya mengakui wilayah RI atas Jawa Tengah, Yogyakarta, dan sebagian Sumatra."
@@ -1735,24 +1735,24 @@
             "Dewan Pertahanan Nasional Sementara",
             "Komite Nasional Indonesia Daerah Sumatra",
             "Pemerintah Revolusioner Republik Indonesia (PRRI)"
-],
+          ],
           k: encodeKey(1),
           formula: "Mandat Radiogram Presiden Soekarno — Pembentukan PDRI",
           steps: "Mandat radiogram Soekarno kepada Sjafruddin Prawiranegara bertujuan membentuk Pemerintahan Darurat Republik Indonesia (PDRI) di Bukittinggi agar mata dunia melihat bahwa pemerintahan RI masih sah dan berdaulat meski ibu kota Yogyakarta diduduki Belanda."
         },
         {
           topic: "Perjanjian Renville",
-          q: "Salah satu konsekuensi militer dari Perjanjian Renville adalah keharusan pasukan TNI meninggalkan daerah-daerah kantong gerilya (<i>pockets</i>) di wilayah yang dikuasai Belanda, yang memicu peristiwa ....",
+          q: "Konsekuensi militer dari Perjanjian Renville adalah keharusan pasukan TNI Divisi Siliwangi untuk hijrah (<i>Long March</i>) menuju Yogyakarta dengan meninggalkan daerah kantong gerilya (<i>pockets</i>) yang berada di wilayah ....",
           options: [
-            "Serangan Umum 1 Maret 1949",
-            "<i>Long March</i> Divisi Siliwangi dari Jawa Barat menuju Yogyakarta",
-            "Pertempuran Medan Area di Sumatra Utara",
-            "Peristiwa Bandung Lautan Api",
-            "Pemberontakan PETA di Blitar"
-],
+            "Jawa Timur",
+            "Jawa Barat",
+            "Sumatra Utara",
+            "Kalimantan Selatan",
+            "Sulawesi Selatan"
+          ],
           k: encodeKey(1),
-          formula: "Dampak Militer Perjanjian Renville — Hijrah Divisi Siliwangi",
-          steps: "Akibat pengakuan Garis Van Mook dalam Perjanjian Renville, sekitar 35.000 pasukan TNI dari daerah kantong gerilya (<i>pockets</i>) di Jawa Barat harus hijrah berjalan kaki menuju wilayah RI di Yogyakarta, yang dikenal sebagai peristiwa <i>Long March</i> Divisi Siliwangi."
+          formula: "Dampak Militer Perjanjian Renville — Hijrah Divisi Siliwangi dari Jawa Barat",
+          steps: "Akibat pengakuan Garis Van Mook dalam Perjanjian Renville, sekitar 35.000 pasukan TNI Divisi Siliwangi harus hijrah berjalan kaki meninggalkan daerah kantong gerilya (<i>pockets</i>) di wilayah Jawa Barat menuju wilayah Republik Indonesia di Yogyakarta."
         },
         {
           topic: "Demokrasi Liberal",
@@ -1763,7 +1763,7 @@
             "Sukiman – Natsir – Ali Sastroamidjojo I – Wilopo – Burhanuddin Harahap – Djuanda – Ali Sastroamidjojo II",
             "Natsir – Sukiman – Ali Sastroamidjojo I – Wilopo – Ali Sastroamidjojo II – Burhanuddin Harahap – Djuanda",
             "Wilopo – Natsir – Sukiman – Burhanuddin Harahap – Ali Sastroamidjojo I – Ali Sastroamidjojo II – Djuanda"
-],
+          ],
           k: encodeKey(0),
           formula: "Urutan Kabinet Demokrasi Liberal (1950–1959): Na-Su-Wi-A-Bu-A-Dju",
           steps: "Urutan 7 kabinet masa Demokrasi Liberal (1950–1959) dapat diingat dengan singkatan Na-Su-Wi-A-Bu-A-Dju: Natsir – Sukiman – Wilopo – Ali Sastroamidjojo I – Burhanuddin Harahap – Ali Sastroamidjojo II – Djuanda."
@@ -1777,7 +1777,7 @@
             "penunjukan langsung oleh pimpinan angkatan bersenjata",
             "kesepakatan antara golongan nasionalis dan komunis",
             "rekomendasi dari Dewan Konstituante di Bandung"
-],
+          ],
           k: encodeKey(1),
           formula: "Konsep Zaken Kabinet (Kabinet Karya / Djuanda 1957)",
           steps: "<i>Zaken kabinet</i> adalah kabinet yang jajaran menterinya diisi oleh para ahli/teknokrat yang kompeten di bidangnya masing-masing, bukan atas dasar jatah kursi partai politik."
@@ -1791,7 +1791,7 @@
             "'Aisyiyah",
             "Gerwani",
             "Perwari"
-],
+          ],
           k: encodeKey(2),
           formula: "Organisasi Perempuan Muhammadiyah — 'Aisyiyah",
           steps: "Organisasi perempuan otonom yang lahir dan bernaung di bawah persyarikatan Muhammadiyah adalah 'Aisyiyah (didirikan K.H. Ahmad Dahlan dan Nyai Walidah), sedangkan Muslimat NU milik NU dan Gerwani berafiliasi ke PKI."
@@ -1805,7 +1805,7 @@
             "Undang-Undang Dasar Sementara Tahun 1950",
             "Keputusan Presiden Nomor 150 Tahun 1959",
             "Undang-Undang Nomor 1 Tahun 1945"
-],
+          ],
           k: encodeKey(1),
           formula: "Landasan Hukum Pemilu 1955 — UU No. 7 Tahun 1953",
           steps: "Dasar hukum penyelenggaraan Pemilu pertama tahun 1955 disahkan pada masa Kabinet Wilopo melalui Undang-Undang Nomor 7 Tahun 1953."
@@ -1819,7 +1819,7 @@
             "mengakui persamaan semua suku bangsa dan persamaan semua bangsa besar maupun kecil",
             "tidak melakukan intervensi atau campur tangan dalam soal-soal dalam negeri negara lain",
             "menyelesaikan segala perselisihan internasional dengan jalan damai"
-],
+          ],
           k: encodeKey(1),
           formula: "Prinsip ke-2 Dasasila Bandung (KAA 1955)",
           steps: "Urutan tiga prinsip pertama Dasasila Bandung: (1) Menghormati hak dasar manusia & Piagam PBB; (2) Menghormati kedaulatan dan integritas teritorial semua bangsa; (3) Mengakui persamaan semua suku bangsa dan negara."
@@ -1833,7 +1833,7 @@
             "5 Juli 1959",
             "17 Agustus 1959",
             "11 Maret 1966"
-],
+          ],
           k: encodeKey(2),
           formula: "Dekrit Presiden 5 Juli 1959",
           steps: "Karena Badan Konstituante gagal menyusun UUD baru hingga berlarut-larut, Presiden Soekarno mengeluarkan Dekrit Presiden pada tanggal 5 Juli 1959 yang membubarkan Konstituante dan memberlakukan kembali UUD 1945."
@@ -1847,7 +1847,7 @@
             "Dekrit Presiden",
             "Tri Komando Rakyat (Trikora)",
             "Nawaksara"
-],
+          ],
           k: encodeKey(1),
           formula: "Konsepsi Presiden 21 Februari 1957",
           steps: "Pada tanggal 21 Februari 1957, Presiden Soekarno menyampaikan gagasannya di Istana Negara yang disebut Konsepsi Presiden 1957, berisi usulan pembentukan Kabinet Gotong Royong dan Dewan Nasional."
@@ -1861,7 +1861,7 @@
             "Masyumi, NU, PSII, dan Perti",
             "PNI, Murba, IPKI, dan NU",
             "Masyumi, PSI, PKI, dan Partai Katolik"
-],
+          ],
           k: encodeKey(0),
           formula: "Kabinet Kaki Empat (Kabinet Gotong Royong)",
           steps: "Kabinet Kaki Empat dalam Konsepsi Presiden 1957 adalah kabinet koalisi yang menyertakan empat partai pemenang Pemilu 1955 sebagai empat kaki penopang pemerintahan, yaitu PNI, Masyumi, NU, dan PKI."
@@ -1875,7 +1875,7 @@
             "Dewan Pertimbangan Agung Sementara (DPAS)",
             "Front Nasional",
             "Dewan Perancang Nasional (Depernas)"
-],
+          ],
           k: encodeKey(1),
           formula: "Pembubaran DPR Pemilu 1955 & Pembentukan DPR-GR",
           steps: "Ketika DPR hasil Pemilu 1955 menolak RAPBN 1960 yang diajukan pemerintah, Soekarno membubarkan DPR tersebut (5 Maret 1960) dan menggantinya dengan Dewan Perwakilan Rakyat Gotong Royong (DPR-GR) yang anggotanya ditunjuk langsung oleh Presiden."
@@ -1889,7 +1889,7 @@
             "Dewan Ekonomi Nasional (DEN)",
             "Biro Perancang Negara (BPN)",
             "Panitia Pemikir Siasat Ekonomi"
-],
+          ],
           k: encodeKey(1),
           formula: "Komando Tertinggi Operasi Ekonomi (KOTOE)",
           steps: "Pada masa Demokrasi Terpimpin, Presiden Soekarno membentuk Komando Tertinggi Operasi Ekonomi (KOTOE) yang dipimpin langsung oleh Presiden untuk mengendalikan dan menggerakkan ekonomi secara terpusat."
@@ -1903,7 +1903,7 @@
             "Lembaga Pembinaan Olahraga Nasional (LPON)",
             "Badan Keolahragaan Republik Indonesia (BKRI)",
             "Kementerian Pendidikan, Pengajaran, dan Kebudayaan"
-],
+          ],
           k: encodeKey(1),
           formula: "Keppres No. 94 Tahun 1962 — Departemen Olahraga (Depora)",
           steps: "Melalui Keppres No. 94 Tahun 1962, Presiden Soekarno membentuk Departemen Olahraga (Depora) dengan Maladi sebagai menterinya untuk menyiapkan perhelatan Asian Games IV (1962) dan GANEFO (1963)."
@@ -1917,7 +1917,7 @@
             "16–18 tahun",
             "19–22 tahun",
             "4–6 tahun"
-],
+          ],
           k: encodeKey(1),
           formula: "Sistem Persekolahan Masa Demokrasi Terpimpin — Jenjang SLTP",
           steps: "Dalam sistem persekolahan nasional masa Demokrasi Terpimpin, pembagian jenjang usia ditetapkan sebagai berikut: SD (6–12 tahun), SLTP/SMP/SMEP/SKKP/ST/MTs (13–15 tahun), dan SLTA (16–18 tahun)."
@@ -1931,7 +1931,7 @@
             "Taktik Pagar Betis",
             "Gerakan Benteng Negara",
             "Operasi Trikora"
-],
+          ],
           k: encodeKey(2),
           formula: "Penumpasan DI/TII Jawa Barat — Taktik Pagar Betis",
           steps: "Penumpasan DI/TII pimpinan Kartosoewirjo di Jawa Barat dilakukan TNI bersama ratusan ribu rakyat menggunakan Taktik Pagar Betis (mengepung rapat kaki gunung tempat persembunyian pemberontak hingga mempersempit ruang gerak mereka)."
@@ -1945,7 +1945,7 @@
             "PNI, PKI, Masyumi, dan Murba",
             "PNI, Partai Katolik, dan NU",
             "PNI, NU, PKI, dan Murba"
-],
+          ],
           k: encodeKey(0),
           formula: "Empat Besar Partai Pemenang Pemilu 1955",
           steps: "Empat besar partai pemenang Pemilu 1955 secara berurutan perolehan suaranya adalah PNI (22,3%), Masyumi (20,9%), NU (18,4%), dan PKI (16,4%)."
@@ -1959,7 +1959,7 @@
             "menciptakan kesejahteraan bagi rakyat melalui seorang ratu adil",
             "menghancurkan negara Republik Indonesia",
             "memperjuangkan kepentingan rakyat"
-],
+          ],
           k: encodeKey(1),
           formula: "Tujuan Gerakan APRA (Kapten Raymond Westerling — Januari 1950)",
           steps: "Di balik mitos Ratu Adil yang dipakai untuk menarik simpati rakyat, tujuan sebenarnya gerakan APRA pimpinan Raymond Westerling adalah mempertahankan bentuk negara federal (khususnya Negara Pasundan) dan mempertahankan tentara KNIL sebagai tentara negara bagian demi kepentingan Belanda."
@@ -1973,7 +1973,7 @@
             "mengajukan pinjaman kepada lembaga keuangan dunia",
             "mendirikan bank-bank nasional",
             "nasionalisasi perusahaan-perusahaan asing"
-],
+          ],
           k: encodeKey(0),
           formula: "Program Gerakan Banteng (Sumitro Djojohadikusumo)",
           steps: "Program Gerakan Banteng yang digagas Sumitro Djojohadikusumo memberikan bantuan kredit (pinjaman modal) serta kemudahan lisensi impor khusus bagi pengusaha pribumi agar mampu bersaing dengan pengusaha asing."
@@ -1987,7 +1987,7 @@
             "terlalu banyak partai politik yang ikut dalam pemerintahan",
             "Indonesia pada saat itu lebih pro-Barat",
             "dasar negara Indonesia menganut paham liberal"
-],
+          ],
           k: encodeKey(1),
           formula: "Landasan Konstitusional Demokrasi Liberal (1950–1959)",
           steps: "Penerapan sistem demokrasi liberal (parlementer) pada 1950–1959 dianggap wajar karena memang sesuai dengan sistem pemerintahan yang diatur oleh konstitusi yang berlaku saat itu, yakni UUDS 1950."
@@ -2001,7 +2001,7 @@
             "politik luar negeri yang memihak Blok Barat",
             "politik luar negeri yang memihak Blok Timur",
             "politik luar negeri yang tidak memihak blok"
-],
+          ],
           k: encodeKey(3),
           formula: "Arah Politik Luar Negeri Masa Demokrasi Terpimpin (1959–1965)",
           steps: "Pada masa Demokrasi Terpimpin, politik luar negeri Indonesia menyimpang dari prinsip bebas aktif karena bersikap konfrontatif terhadap negara Barat/kapitalis (OLDEFO) dan cenderung memihak Blok Timur (membentuk Poros Jakarta–Peking–Pyongyang)."
@@ -2015,7 +2015,7 @@
             "kedudukan presiden di atas MPR",
             "MPR tidak dapat memberhentikan presiden",
             "MPR memiliki hak mengangkat presiden seumur hidup"
-],
+          ],
           k: encodeKey(2),
           formula: "Dampak Dekrit Presiden 5 Juli 1959 terhadap Lembaga Negara",
           steps: "Pasca Dekrit Presiden 5 Juli 1959, Presiden Soekarno membentuk MPRS dan mengangkat sendiri seluruh anggotanya melalui Penetapan Presiden. Secara praktik politik saat itu, kedudukan Presiden berada di atas MPR."
@@ -2029,14 +2029,14 @@
             "menghindari serangan kembali dari para penguasa kolonial",
             "menghentikan segala tindakan pemerintah kolonial di wilayah Asia",
             "mengangkat Indonesia menjadi pemimpin dunia"
-],
+          ],
           k: encodeKey(1),
           formula: "Tujuan Proyek Politik Mercusuar (GANEFO & CONEFO)",
           steps: "Proyek mercusuar seperti pembangunan Gelora Bung Karno, Monas, penyelenggaraan GANEFO, dan pembangunan gedung CONEFO bertujuan menjadikan Indonesia sebagai pusat/pemimpin bagi negara-negara berkembang (NEFO) serta mengangkat derajat dan prestise bangsa Indonesia agar sejajar dengan negara maju di mata dunia."
         }
       ];
 
-      // Fisher-Yates Shuffle untuk mengacak urutan soal setiap kali web dibuka/diulang
+      // Fisher-Yates Shuffle dasar
       function shuffleArray(list) {
         const arr = list.slice();
         for (let i = arr.length - 1; i > 0; i--) {
@@ -2048,7 +2048,34 @@
         return arr;
       }
 
-      let questions = shuffleArray(rawQuestions);
+      // Acak urutan soal sekaligus acak susunan pilihan jawaban PG (A-E)
+      function prepareQuizData(list) {
+        const shuffledQuestions = shuffleArray(list);
+        return shuffledQuestions.map(function (item) {
+          const origCorrectIdx = decodeKey(item.k);
+          const pairedOptions = item.options.map(function (optText, idx) {
+            return {
+              text: optText,
+              isCorrect: idx === origCorrectIdx
+            };
+          });
+          const shuffledOptions = shuffleArray(pairedOptions);
+          const newCorrectIdx = shuffledOptions.findIndex(function (opt) {
+            return opt.isCorrect;
+          });
+
+          return {
+            topic: item.topic,
+            q: item.q,
+            options: shuffledOptions.map(function (opt) { return opt.text; }),
+            k: encodeKey(newCorrectIdx),
+            formula: item.formula,
+            steps: item.steps
+          };
+        });
+      }
+
+      let questions = prepareQuizData(rawQuestions);
       const letters = ["A", "B", "C", "D", "E"];
       let currentIndex = 0;
       let userAnswers = new Array(questions.length).fill(null);
@@ -2188,7 +2215,7 @@
       }
 
       function resetAll() {
-        questions = shuffleArray(rawQuestions);
+        questions = prepareQuizData(rawQuestions);
         currentIndex = 0;
         userAnswers = new Array(questions.length).fill(null);
         revealedQuestions = new Array(questions.length).fill(false);
